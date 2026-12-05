@@ -2,7 +2,7 @@
   "api_version": 2,
   "id": "acode.vue",
   "name": "Vue 3 语言支持",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "summary": "使用本机 Vue 语言工具，在 .vue 单文件组件中跳转到模板绑定方法、导入函数和子组件定义。",
   "author": "acode",
   "license": "MIT",

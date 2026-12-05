@@ -2,7 +2,7 @@
   "api_version": 2,
   "id": "acode.go",
   "name": "Go 语言支持",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "summary": "使用本机 Go 和 gopls，支持定义/实现跳转、查找引用、悬停查看签名与 GoDoc、手动格式化和整理导入。",
   "author": "acode",
   "license": "MIT",

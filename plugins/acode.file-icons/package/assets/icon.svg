@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect x="2" y="2" width="28" height="28" rx="6" fill="#182130" stroke="#415571" stroke-width="1.5"/>
-  <path d="M7 11a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z" fill="#E3B36E"/>
-  <rect x="11" y="15" width="10" height="2" rx="1" fill="#182130"/>
-  <rect x="11" y="19" width="7" height="2" rx="1" fill="#182130"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A2639"/>
+      <stop offset="100%" stop-color="#101826"/>
+    </linearGradient>
+    <linearGradient id="folder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6C96E"/>
+      <stop offset="100%" stop-color="#D9983A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#6384B0" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="17" y="12" width="16" height="22" rx="3" fill="#4DA3FF"/>
+  <rect x="28" y="10" width="16" height="22" rx="3" fill="#42B883"/>
+  <rect x="35" y="15" width="14" height="20" rx="3" fill="#FF7849"/>
+  <path d="M11 26C11 23.8 12.8 22 15 22H26.5L30.5 26H49C51.2 26 53 27.8 53 30V47C53 49.2 51.2 51 49 51H15C12.8 51 11 49.2 11 47V26Z" fill="url(#folder)"/>
+  <path d="M11 30H53" stroke="#FFF2C6" stroke-opacity="0.4" stroke-width="1.4"/>
+  <rect x="18" y="36" width="18" height="3" rx="1.5" fill="#182130" fill-opacity="0.55"/>
+  <rect x="18" y="42" width="12" height="3" rx="1.5" fill="#182130" fill-opacity="0.4"/>
 </svg>

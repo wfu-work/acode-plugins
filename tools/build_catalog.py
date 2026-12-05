@@ -234,6 +234,19 @@ def pack(source):
             entry[opt] = manifest[opt]
     if swatches:
         entry["swatches"] = swatches
+    icon_path = manifest.get("icon")
+    if icon_path and icon_path.endswith(".svg"):
+        icon_bytes = (root / icon_path).read_bytes()
+        validate_svg(icon_bytes, root / icon_path)
+        entry["icon_svg"] = icon_bytes.decode("utf-8").strip()
+    readme_path = manifest.get("readme")
+    if readme_path:
+        readme_text = (root / readme_path).read_text(encoding="utf-8").replace("\r\n", "\n").strip()
+        ensure(
+            0 < len(readme_text.encode("utf-8")) <= 64 * 1024,
+            f"{root}/{readme_path}: README exceeds 64 KiB or is empty",
+        )
+        entry["readme"] = readme_text
     return entry, OUTPUT / "packages" / f"{plugin_id}@{version}.acode-plugin", blob
 
 

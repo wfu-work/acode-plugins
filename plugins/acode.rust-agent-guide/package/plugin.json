@@ -2,7 +2,7 @@
   "api_version": 2,
   "id": "acode.rust-agent-guide",
   "name": "Rust Agent 工程规范",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "在 Rust 工作区（Cargo.toml）中自动为 AI Agent 注入错误处理、Clippy 零告警与测试验收规范，附带工程检查表与状态栏提示。",
   "author": "acode",
   "license": "MIT",

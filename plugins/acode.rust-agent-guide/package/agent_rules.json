@@ -1,0 +1,16 @@
+[
+  {
+    "id": "no-prod-unwrap",
+    "name": "生产代码错误处理规范",
+    "description": "引导 AI Agent 避免在非测试 Rust 代码中使用 unwrap/expect。",
+    "when_files": ["Cargo.toml"],
+    "body": "In Rust production code (outside #[cfg(test)]), avoid `.unwrap()` and `.expect()` on fallible operations; propagate errors with `?`/`anyhow::Context` or use safe fallbacks (`unwrap_or_else`, `let ... else`)."
+  },
+  {
+    "id": "clippy-and-tests",
+    "name": "Clippy 与单元测试门禁",
+    "description": "要求改动 Rust 代码后运行格式化、Clippy 与单元测试。",
+    "when_files": ["Cargo.toml"],
+    "body": "After modifying Rust code, verify with `rustfmt --check`, `cargo clippy --tests -- -D clippy::all` (without adding new `#[allow(...)]` unless strictly justified), and `cargo test`."
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "angular-guide",
+    "title": "Angular 工具准备与使用速查",
+    "description": "在含 angular.json 的本地 Angular 项目中支持外部 HTML 模板跳转。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "Node.js", "value": "准备与项目 Angular 主版本兼容的 Node.js" },
+      { "key": "npm --prefix", "value": "在卡片显示的专用目录手动安装 @angular/language-server（加 --ignore-scripts）" },
+      { "key": "F12 / ⌘+点击", "value": "从 (click)=\"save()\" 等模板绑定跳转到 .ts 组件定义" }
+    ]
+  }
+]

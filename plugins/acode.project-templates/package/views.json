@@ -1,0 +1,14 @@
+[
+  {
+    "id": "template-modes",
+    "title": "模板写入策略说明",
+    "description": "所有模板均安全写入当前本地工作区根目录，拒绝符号链接。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": ".editorconfig", "value": "仅在不存在时新建（create_only）" },
+      { "key": "Dockerfile", "value": "仅在不存在时新建（create_only）" },
+      { "key": ".dockerignore", "value": "存在时安全追加，不存在时新建（append）" },
+      { "key": "LICENSE", "value": "仅在不存在时新建（create_only）" }
+    ]
+  }
+]

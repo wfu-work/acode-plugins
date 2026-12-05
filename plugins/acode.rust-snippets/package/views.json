@@ -1,0 +1,18 @@
+[
+  {
+    "id": "snippet-cheatsheet",
+    "title": "Rust 片段速查表",
+    "description": "在 .rs 文件中打开命令面板选择「插入代码片段」，输入以下短名筛选。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "testfn", "value": "单元测试函数（光标自动选中函数名）" },
+      { "key": "testmod", "value": "#[cfg(test)] mod tests 测试模块" },
+      { "key": "struct", "value": "带 #[derive(Clone, Debug)] 的结构体" },
+      { "key": "impl", "value": "impl 实现块与 new() 构造函数" },
+      { "key": "enum", "value": "带常用派生的枚举类型" },
+      { "key": "resultfn", "value": "返回 anyhow::Result<()> 的函数" },
+      { "key": "asyncfn", "value": "异步 Result 函数模板" },
+      { "key": "trait", "value": "Trait 接口定义" }
+    ]
+  }
+]

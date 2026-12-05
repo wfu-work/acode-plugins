@@ -1,0 +1,58 @@
+[
+  {
+    "language": "rust",
+    "prefix": "testfn",
+    "name": "单元测试函数",
+    "description": "插入带有 #[test] 标记和示例断言的测试函数。",
+    "body": "#[test]\nfn ${1:test_name}() {\n    $0\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "struct",
+    "name": "结构体定义",
+    "description": "声明一个带常用派生宏的结构体。",
+    "body": "#[derive(Clone, Debug)]\nstruct ${1:Example} {\n    $0\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "impl",
+    "name": "实现块与构造函数",
+    "description": "为结构体添加实现块与 new 构造函数。",
+    "body": "impl ${1:Example} {\n    fn new() -> Self {\n        $0\n    }\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "enum",
+    "name": "枚举定义",
+    "description": "声明一个带 Debug/Clone/PartialEq 派生的枚举。",
+    "body": "#[derive(Clone, Debug, PartialEq, Eq)]\nenum ${1:Kind} {\n    $0,\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "resultfn",
+    "name": "返回 Result 的函数",
+    "description": "声明一个返回 anyhow::Result 的函数骨架。",
+    "body": "fn ${1:process}() -> anyhow::Result<()> {\n    $0\n    Ok(())\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "asyncfn",
+    "name": "异步函数",
+    "description": "声明一个返回 Result 的 async 函数。",
+    "body": "async fn ${1:fetch}() -> anyhow::Result<()> {\n    $0\n    Ok(())\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "trait",
+    "name": "Trait 定义",
+    "description": "声明一个新的 trait 接口。",
+    "body": "trait ${1:Service} {\n    $0\n}"
+  },
+  {
+    "language": "rust",
+    "prefix": "testmod",
+    "name": "测试模块",
+    "description": "插入 #[cfg(test)] mod tests 单元测试块。",
+    "body": "#[cfg(test)]\nmod tests {\n    use super::*;\n\n    #[test]\n    fn ${1:works}() {\n        $0\n    }\n}"
+  }
+]

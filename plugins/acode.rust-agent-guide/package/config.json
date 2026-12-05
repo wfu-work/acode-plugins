@@ -1,0 +1,26 @@
+[
+  {
+    "key": "edition",
+    "title": "目标 Rust Edition",
+    "description": "指定当前工作区偏好的 Rust Edition 规范。",
+    "kind": "enum",
+    "default": "2021",
+    "options": ["2021", "2024"]
+  },
+  {
+    "key": "strict_clippy",
+    "title": "严格 Clippy 门禁",
+    "description": "要求 Clippy 零告警且不新增抑制属性。",
+    "kind": "boolean",
+    "default": true
+  },
+  {
+    "key": "max_fn_lines",
+    "title": "单函数建议行数上限",
+    "description": "超出该阈值时优先拆分为职责清晰的辅助函数。",
+    "kind": "integer",
+    "default": 80,
+    "min": 20,
+    "max": 200
+  }
+]

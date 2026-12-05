@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "acode.file-icons",
+  "name": "Tinted File Icons",
+  "version": "1.1.0",
+  "summary": "为资源管理器、标签栏、快速打开与搜索结果提供矢量彩色文件与目录图标，支持深色与浅色主题自适应。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Icons"],
+  "icon_theme": "icons.json"
+}

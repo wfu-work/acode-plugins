@@ -1,0 +1,17 @@
+[
+  {
+    "key": "default_indent",
+    "title": "默认缩进风格",
+    "description": "记录偏好的项目缩进风格，便于团队模板统一参考。",
+    "kind": "enum",
+    "default": "spaces-4",
+    "options": ["spaces-2", "spaces-4", "tabs"]
+  },
+  {
+    "key": "strict_create_only",
+    "title": "保护已有文件",
+    "description": "仅新建模式的模板遇到同名文件时拒绝覆盖。",
+    "kind": "boolean",
+    "default": true
+  }
+]

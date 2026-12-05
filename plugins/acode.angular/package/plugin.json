@@ -1,0 +1,16 @@
+{
+  "api_version": 2,
+  "id": "acode.angular",
+  "name": "Angular 语言支持",
+  "version": "1.1.0",
+  "summary": "使用本机 Angular 语言服务，从外部 HTML 模板跳转到对应 TypeScript 组件的方法和属性定义。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Languages"],
+  "language_server": "angular",
+  "views": "views.json",
+  "status_bar": "status.json"
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "vue-guide",
+    "title": "Vue 3 工具准备与跳转速查",
+    "description": "在声明了 vue 依赖的本地项目中为 .vue 文件提供符号与组件跳转。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "Node.js", "value": "需要支持 module.registerHooks 的 Node.js 22.15+" },
+      { "key": "npm --prefix", "value": "在卡片专用目录安装 typescript-language-server、typescript、@vue/typescript-plugin" },
+      { "key": "F12 / ⌘+点击", "value": "从模板事件、子组件标签和脚本调用跳转到定义" }
+    ]
+  }
+]

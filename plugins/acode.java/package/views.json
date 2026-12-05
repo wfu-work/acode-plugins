@@ -1,0 +1,13 @@
+[
+  {
+    "id": "java-guide",
+    "title": "Java 轻量模式与 Maven 增强模式速查",
+    "description": "默认使用本机 JDK 21+ 进行零配置源码跳转，受信任 Maven 工作区可按需开启 JDT LS。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "轻量模式", "value": "仅需本机 JDK 21+（JAVA_HOME 或 PATH），不运行构建、支持重载解析" },
+      { "key": "增强模式", "value": "手动解压 Eclipse JDT LS 至专用目录后，在受信任的 pom.xml 工作区开启" },
+      { "key": "F12 / Hover", "value": "跳到项目源码或依赖只读定义，增强模式下支持签名与 Javadoc 悬停" }
+    ]
+  }
+]

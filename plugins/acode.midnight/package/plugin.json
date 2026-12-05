@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "acode.midnight",
+  "name": "Midnight Slate",
+  "version": "1.1.0",
+  "summary": "为编辑器和侧栏应用深蓝灰界面与语法配色，搭配低对比度边框与冷蓝色强调色。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Themes"],
+  "color_theme": "colors.json"
+}

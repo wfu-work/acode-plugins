@@ -1,0 +1,6 @@
+{
+  "label": "Go (gopls)",
+  "tooltip": "Go 语言支持插件已启用，点击查看详情与命令速查。",
+  "icon": "cpu",
+  "tone": "accent"
+}

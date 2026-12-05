@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "plugins": [
+    {
+      "id": "acode.angular",
+      "name": "Angular 语言支持",
+      "summary": "使用本机 Angular 语言服务，从外部 HTML 模板跳转到对应 TypeScript 组件的方法和属性定义。",
+      "version": "1.1.0",
+      "sha256": "603d74d693d3f265998ba7daf2098c7f6700a33ed88c6977ad0d07ed8c3c7620",
+      "capabilities": [
+        "views",
+        "status_bar",
+        "language_server"
+      ],
+      "size_bytes": 2315,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.file-icons",
+      "name": "Tinted File Icons",
+      "summary": "为资源管理器、标签栏、快速打开与搜索结果提供矢量彩色文件与目录图标，支持深色与浅色主题自适应。",
+      "version": "1.1.0",
+      "sha256": "8451a33909557e2814ce3df7b8dc9a990c722ff75188dfb3fd87aecdd34e6d01",
+      "capabilities": [
+        "icon_theme"
+      ],
+      "size_bytes": 9045,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.gitignore",
+      "name": "Git 忽略模板",
+      "summary": "离线选择 Go、Node、Python、Java、Maven、Rust 和 macOS 忽略模板，预览后新建或追加 .gitignore，不覆盖已有规则。",
+      "version": "1.1.0",
+      "sha256": "710fe9f3fe770ffb2a9870c3ba382e60471e9426693a779cd08e3e72ec46325f",
+      "capabilities": [
+        "gitignore_templates"
+      ],
+      "size_bytes": 13175,
+      "author": "acode",
+      "license": "CC0-1.0",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.go",
+      "name": "Go 语言支持",
+      "summary": "使用本机 Go 和 gopls，支持定义/实现跳转、查找引用、悬停查看签名与 GoDoc、手动格式化和整理导入。",
+      "version": "1.1.0",
+      "sha256": "445bb8d7d13c451b61155085440a9a54566c77e489ede7a013aed8d55702c93d",
+      "capabilities": [
+        "views",
+        "status_bar",
+        "language_server"
+      ],
+      "size_bytes": 2589,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.java",
+      "name": "Java 语言支持",
+      "summary": "使用本机 JDK 21+ 跳转到 Java 类、方法和构造器并区分重载；可选启用 Maven 项目增强模式（JDT LS）。",
+      "version": "1.1.0",
+      "sha256": "595d0878a15195061fb957c9f1d763a9a77ff39072a64fadb2132dcfc7fade5f",
+      "capabilities": [
+        "views",
+        "status_bar",
+        "language_server"
+      ],
+      "size_bytes": 2476,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.midnight",
+      "name": "Midnight Slate",
+      "summary": "为编辑器和侧栏应用深蓝灰界面与语法配色，搭配低对比度边框与冷蓝色强调色。",
+      "version": "1.1.0",
+      "sha256": "383fa4160a875ccc13954376dc44c0dbb03d9a71e188ab42ddb1bdd7959d52ef",
+      "capabilities": [
+        "color_theme"
+      ],
+      "size_bytes": 3102,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "swatches": [
+        "#101722",
+        "#182130",
+        "#8cb8ff",
+        "#cdd8ea"
+      ]
+    },
+    {
+      "id": "acode.project-templates",
+      "name": "项目常用文件模板",
+      "summary": "一键在本地工作区安全生成 .editorconfig、多阶段 Dockerfile、.dockerignore、MIT LICENSE 与贡献指南，不覆盖已有文件。",
+      "version": "1.0.0",
+      "sha256": "0d78af60f42a729767ba9855c1a1e1ffd4a7128df5d0598b05e82f4daf461a73",
+      "capabilities": [
+        "file_templates",
+        "configuration",
+        "views"
+      ],
+      "size_bytes": 5255,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.rust-agent-guide",
+      "name": "Rust Agent 工程规范",
+      "summary": "在 Rust 工作区（Cargo.toml）中自动为 AI Agent 注入错误处理、Clippy 零告警与测试验收规范，附带工程检查表与状态栏提示。",
+      "version": "1.0.0",
+      "sha256": "1d99ec477715f0de9fded5595cf53b2eed0387e04f224aea5d0bc35486be9005",
+      "capabilities": [
+        "agent_rules",
+        "configuration",
+        "views",
+        "status_bar"
+      ],
+      "size_bytes": 4235,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.rust-snippets",
+      "name": "Rust 常用片段",
+      "summary": "快速插入带光标占位与自动缩进的 Rust 常用模板（单元测试、结构体、实现块、枚举、Result 函数等），附带语法速查表。",
+      "version": "1.1.0",
+      "sha256": "45a5748e1cdf690db4833c0fa797f3bc891e1ae35b84c1b72ab1e95945d1b5e5",
+      "capabilities": [
+        "snippets",
+        "views"
+      ],
+      "size_bytes": 4453,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    },
+    {
+      "id": "acode.vue",
+      "name": "Vue 3 语言支持",
+      "summary": "使用本机 Vue 语言工具，在 .vue 单文件组件中跳转到模板绑定方法、导入函数和子组件定义。",
+      "version": "1.1.0",
+      "sha256": "7bb271c426918ca4c6bd08aa6e51deea41166782ea70f08340d3e73f4b8f5129",
+      "capabilities": [
+        "views",
+        "status_bar",
+        "language_server"
+      ],
+      "size_bytes": 2193,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0"
+    }
+  ]
+}

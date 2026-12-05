@@ -1,0 +1,16 @@
+{
+  "api_version": 2,
+  "id": "acode.java",
+  "name": "Java 语言支持",
+  "version": "1.1.0",
+  "summary": "使用本机 JDK 21+ 跳转到 Java 类、方法和构造器并区分重载；可选启用 Maven 项目增强模式（JDT LS）。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Languages"],
+  "language_server": "java",
+  "views": "views.json",
+  "status_bar": "status.json"
+}

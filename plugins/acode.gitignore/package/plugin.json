@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "acode.gitignore",
+  "name": "Git 忽略模板",
+  "version": "1.1.0",
+  "summary": "离线选择 Go、Node、Python、Java、Maven、Rust 和 macOS 忽略模板，预览后新建或追加 .gitignore，不覆盖已有规则。",
+  "author": "acode",
+  "license": "CC0-1.0",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Templates"],
+  "gitignore_templates": "templates.json"
+}

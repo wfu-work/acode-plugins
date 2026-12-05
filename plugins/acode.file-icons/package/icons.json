@@ -1,0 +1,39 @@
+{
+  "file": "icons/file.svg",
+  "folder": "icons/folder.svg",
+  "folder_open": "icons/folder-open.svg",
+  "file_names": {
+    "Cargo.toml": "icons/config.svg",
+    "Cargo.lock": "icons/config.svg",
+    "package.json": "icons/json.svg",
+    "tsconfig.json": "icons/json.svg",
+    "Makefile": "icons/config.svg",
+    "Dockerfile": "icons/config.svg",
+    ".gitignore": "icons/config.svg",
+    ".editorconfig": "icons/config.svg"
+  },
+  "extensions": {
+    "rs": "icons/rust.svg",
+    "go": "icons/go.svg",
+    "ts": "icons/ts.svg",
+    "tsx": "icons/ts.svg",
+    "d.ts": "icons/ts.svg",
+    "js": "icons/js.svg",
+    "jsx": "icons/js.svg",
+    "mjs": "icons/js.svg",
+    "py": "icons/py.svg",
+    "java": "icons/java.svg",
+    "vue": "icons/vue.svg",
+    "json": "icons/json.svg",
+    "jsonc": "icons/json.svg",
+    "md": "icons/md.svg",
+    "toml": "icons/config.svg",
+    "yaml": "icons/config.svg",
+    "yml": "icons/config.svg"
+  },
+  "light": {
+    "file": "icons/file-light.svg",
+    "folder": "icons/folder-light.svg",
+    "folder_open": "icons/folder-open-light.svg"
+  }
+}

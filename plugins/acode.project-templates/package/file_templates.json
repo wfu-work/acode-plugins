@@ -1,0 +1,34 @@
+[
+  {
+    "id": "editorconfig",
+    "name": "EditorConfig",
+    "description": "统一 UTF-8、LF 换行、去除行尾空格与缩进规范。",
+    "default_filename": ".editorconfig",
+    "mode": "create_only",
+    "body": "root = true\n\n[*]\ncharset = utf-8\nend_of_line = lf\ninsert_final_newline = true\ntrim_trailing_whitespace = true\nindent_style = space\nindent_size = 4\n\n[*.{json,yml,yaml,toml,ts,tsx,js,jsx,vue,html,css}]\nindent_size = 2\n\n[Makefile]\nindent_style = tab\n"
+  },
+  {
+    "id": "dockerfile-rust",
+    "name": "Dockerfile (Rust 多阶段)",
+    "description": "使用 rust:slim 构建并拷贝产物至精简 debian-slim 运行镜像。",
+    "default_filename": "Dockerfile",
+    "mode": "create_only",
+    "body": "FROM rust:1-slim AS builder\nWORKDIR /app\nCOPY Cargo.toml Cargo.lock ./\nCOPY src ./src\nRUN cargo build --release --locked\n\nFROM debian:bookworm-slim\nWORKDIR /app\nCOPY --from=builder /app/target/release/app /usr/local/bin/app\nENTRYPOINT [\"/usr/local/bin/app\"]\n"
+  },
+  {
+    "id": "dockerignore",
+    "name": "Docker Ignore",
+    "description": "追加常见的构建目录与密钥忽略规则，减小镜像上下文体积。",
+    "default_filename": ".dockerignore",
+    "mode": "append",
+    "body": ".git\n.gitignore\ntarget/\nnode_modules/\ndist/\nbuild/\n.env\n.env.*\n*.log\n"
+  },
+  {
+    "id": "mit-license",
+    "name": "MIT License",
+    "description": "生成标准 MIT 开源协议文件（仅在尚无 LICENSE 时创建）。",
+    "default_filename": "LICENSE",
+    "mode": "create_only",
+    "body": "MIT License\n\nCopyright (c) 2026 Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\n"
+  }
+]

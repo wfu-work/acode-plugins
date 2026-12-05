@@ -1,16 +1,27 @@
 [
   {
     "id": "go-shortcuts",
-    "title": "Go 导航与编辑命令速查",
-    "description": "在含 go.mod 或 go.work 的本地 Go 项目中启用后可用。",
+    "title": "Go 语言服务与编辑命令速查",
+    "description": "在含 go.mod 或 go.work 的本地 Go 项目中启用语言服务后可用。",
     "kind": "cheatsheet",
     "items": [
       { "key": "F12 / ⌘+点击", "value": "跳转到符号定义" },
       { "key": "Hover", "value": "悬停查看函数签名与 GoDoc" },
-      { "key": "Go: 查找引用", "value": "列出当前符号的全部引用位置" },
-      { "key": "Go: 跳转到实现", "value": "查看接口与具体类型实现" },
-      { "key": "Go: 格式化文档", "value": "使用 gopls 格式化当前缓冲区（可一次撤销）" },
-      { "key": "Go: 整理导入", "value": "自动补充缺失导入、移除未使用导入并排序" }
+      { "key": "Go: 查找引用 / 跳转到实现", "value": "列出符号全部引用或接口具体实现" },
+      { "key": "Go: 格式化文档 / 整理导入", "value": "使用 gopls 格式化并自动补全/清理导入" }
+    ]
+  },
+  {
+    "id": "go-cheatsheet",
+    "title": "Go 工程命令与片段速查",
+    "description": "常用构建、竞态检测、性能剖析与内置代码片段前缀。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "go test -race -count=1 ./...", "value": "禁用测试缓存并启用数据竞态检测运行全量测试" },
+      { "key": "go vet ./... && golangci-lint run", "value": "运行标准静态分析与社区全套 Lint 规则" },
+      { "key": "go test -bench=. -benchmem ./...", "value": "运行性能基准测试并输出堆内存分配次数" },
+      { "key": "errw / tdt / ctxto / egrp", "value": "错误包装、表驱动测试、超时上下文与 errgroup 并发片段" },
+      { "key": "httph / mw / sjson / iface / bench / graceful", "value": "HTTP JSON 处理器、中间件、结构体、接口、基准测试与优雅退出" }
     ]
   }
 ]

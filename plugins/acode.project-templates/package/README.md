@@ -1,17 +1,16 @@
-# 项目常用文件模板
+# 项目脚手架 & DevOps 套件
 
-纯声明式 V2 项目文件脚手架模板包：一键在当前打开的本地工作区根目录安全生成常用工程配置文件，不运行任何外部脚本。
+将原 `项目常用文件模板` 与 `Docker & CI/CD 工程套件` 去重合并为单一官方插件，一站式提供新项目初始化脚手架、容器编排与 CI/CD 片段。
 
-## 内置模板
-- **`.editorconfig`** — 统一团队缩进、换行符（LF）与行尾空白规范
-- **多阶段 `Dockerfile`** — 精简构建层与运行层的容器镜像模板
-- **`.dockerignore`** — 过滤构建产物、依赖目录与敏感文件，加速构建
-- **MIT `LICENSE`** — 标准开源协议文件模板
-- **贡献指南 `CONTRIBUTING.md`** — PR 规范与本地校验说明
+## 核心能力
+- **7 个安全工程模板**（拒绝覆盖已有文件、拒绝符号链接）：
+  - 基础规范：`.editorconfig`、`LICENSE`（MIT）
+  - 容器与编排：`Dockerfile (Rust 多阶段)`、`Dockerfile (Node.js 多阶段)`、`docker-compose.yml`、`.dockerignore`（安全追加）
+  - 持续集成：`ci.yml`（GitHub Actions CI 骨架）
+- **8 个 Docker / YAML 代码片段**：
+  - Dockerfile：`dfnode`、`dfgo`、`dfpy`、`dfhealth`
+  - GitHub Actions / Compose：`ghci`、`ghrust`、`ghmatrix`、`dcsvc`
+- **偏好设置与双速查视图**：统一管理缩进风格、基础镜像偏好、非 root 约束，并随时查看 Docker/CI 常用命令与模板策略。
 
-## 安全写入保障
-- **仅新建模式（`create_only`）**：若目标文件已存在，拒绝覆盖以防误删你的配置。
-- **路径与符号链接防护**：仅允许单级安全文件名并拒绝符号链接逃逸，写入后自动在编辑器中打开。
-
-## 使用方法
-安装完成后，直接在详情页的 **文件模板** 区域点击对应模板右侧的 **应用** 按钮即可生成；也可在 **插件设置** 中自定义默认选项。
+## 启用方法
+点击上方 **安装** 即可在插件详情页一键生成各类工程文件，并在 `Dockerfile` / `.yml` / `.yaml` 文件中展开 DevOps 代码片段。

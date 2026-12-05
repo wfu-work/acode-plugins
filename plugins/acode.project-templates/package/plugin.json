@@ -1,16 +1,17 @@
 {
   "api_version": 2,
   "id": "acode.project-templates",
-  "name": "项目常用文件模板",
-  "version": "1.0.1",
-  "summary": "一键在本地工作区安全生成 .editorconfig、多阶段 Dockerfile、.dockerignore、MIT LICENSE 与贡献指南，不覆盖已有文件。",
+  "name": "项目脚手架 & DevOps 套件",
+  "version": "2.0.0",
+  "summary": "项目初始化与容器 CI 一体化套件：安全生成 .editorconfig、MIT LICENSE、Rust/Node 多阶段 Dockerfile、docker-compose.yml、.dockerignore 与 GitHub Actions CI，附 8 个 Docker/CI 片段与速查表。",
   "author": "acode",
   "license": "MIT",
   "icon": "assets/icon.svg",
   "readme": "README.md",
   "min_acode_version": "1.0.0",
-  "categories": ["Templates"],
+  "categories": ["Templates", "Snippets"],
   "file_templates": "file_templates.json",
+  "snippets": "snippets.json",
   "configuration": "config.json",
   "views": "views.json"
 }

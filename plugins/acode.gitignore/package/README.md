@@ -1,17 +1,12 @@
-# Git 忽略模板
+# Git 工程与忽略套件
 
-完全离线的 `.gitignore` 规则模板库，内置 7 套常用开发生态模板，源自 GitHub 官方 `gitignore` 仓库（CC0-1.0 公共领域许可）。
+将原 `Git 忽略模板` 与 `Git 工作流 & PR 规范套件` 整合为单一 Git 全流程官方插件，覆盖日常 `.gitignore` 管理、协作模板、AI 提交规范与高频急救命令。
 
-## 内置模板
-- **Go**（编译产物、测试二进制、工作区临时文件）
-- **Node**（`node_modules/`、打包产物、环境变量与缓存）
-- **Python**（`__pycache__/`、虚拟环境、打包与测试缓存）
-- **Java**（`.class`、`.jar`、日志与调试转储）
-- **Maven**（`target/`、构建标记与依赖报告）
-- **Rust**（`target/`、`Cargo.rs.bk` 等）
-- **macOS**（`.DS_Store`、AppleDouble `._*` 与 Spotlight 索引）
+## 核心能力
+- **离线 `.gitignore` 模板库**：内置 Go、Node、Python、Java、Maven、Rust 与 macOS 忽略规则，支持预览后新建或安全追加，绝不覆盖已有条目。
+- **4 个协作工程模板**：一键安全创建 `PULL_REQUEST_TEMPLATE.md`、`CHANGELOG.md`（Keep a Changelog）、`.gitattributes`（跨平台统一 LF 与二进制保护）与 `BUG_REPORT.md`。
+- **全局 AI 提交与历史安全规范**：自动约束所有 AI 智能体采用 Conventional Commits，提交前检查 `git status`/`diff --stat` 防止密钥或调试代码误入，禁止未经确认的破坏性历史重写。
+- **双速查视图**：内嵌「Git 高频操作与急救速查（`reflog` / `worktree` / `bisect` / `rebase -i`）」与「Conventional Commits 速查指南」。
 
-## 使用方法
-1. 安装后即自动生效。
-2. 打开命令面板（`Cmd+Shift+P` / `Ctrl+Shift+P`）或点击「源代码管理 → …」菜单，执行 **Git：添加 .gitignore 模板**。
-3. 多选需要的模板，预览合并差异后确认写入，**仅追加缺失规则，绝不覆盖你已有的 `.gitignore` 内容**。
+## 启用方法
+点击上方 **安装** 即可在插件详情页使用全部忽略模板、工程模板与速查表；AI 提交规范在启用状态下对所有 Git 仓库自动生效。

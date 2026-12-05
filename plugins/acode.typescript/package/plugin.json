@@ -1,15 +1,19 @@
 {
   "api_version": 2,
   "id": "acode.typescript",
-  "name": "TypeScript / JS 语言支持",
-  "version": "1.0.0",
-  "summary": "使用本机 typescript-language-server，为 TS、TSX、JS 与 JSX 项目提供定义跳转、类型声明定位与悬停提示。",
+  "name": "TypeScript / React 完整套件",
+  "version": "2.0.0",
+  "summary": "TS / JS / React 一站式官方插件：集成 typescript-language-server 跳转悬停、10 个 TS/React 片段、严格类型与 Hooks AI 规范及速查表。",
   "author": "acode",
   "license": "MIT",
   "icon": "assets/icon.svg",
   "readme": "README.md",
   "min_acode_version": "1.0.0",
+  "categories": ["Languages", "Snippets", "AI"],
+  "language_server": "typescript",
+  "snippets": "snippets.json",
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
   "views": "views.json",
-  "status_bar": "status.json",
-  "language_server": "typescript"
+  "status_bar": "status.json"
 }

@@ -10,5 +10,17 @@
       { "key": "鼠标悬停", "value": "查看静态类型推断与 Docstring" },
       { "key": "安装方式", "value": "npm --prefix <工具目录> install pyright 或 uv tool install basedpyright" }
     ]
+  },
+  {
+    "id": "python-cheatsheet",
+    "title": "Python 工具链与片段速查",
+    "description": "常用工程验证命令与内置片段前缀。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "uv sync / uv run pytest", "value": "同步锁文件依赖并运行单元测试" },
+      { "key": "ruff check --fix && ruff format", "value": "极速静态检查与代码格式化" },
+      { "key": "dcls / afn / pmodel / fapi", "value": "Dataclass、异步并发、Pydantic 与 FastAPI 片段" },
+      { "key": "pfix / pparam / logsetup / cli / readjson", "value": "Pytest 测试、日志初始化、CLI 与安全读取 JSON 片段" }
+    ]
   }
 ]

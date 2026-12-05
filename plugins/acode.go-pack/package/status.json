@@ -1,6 +1,0 @@
-{
-  "label": "Go Guard",
-  "tooltip": "Go 工程与 Agent 套件已启用：含 10 个 Go 片段与 go.mod 工作区 AI 规范。",
-  "icon": "sparkles",
-  "tone": "accent"
-}

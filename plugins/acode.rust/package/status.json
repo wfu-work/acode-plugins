@@ -1,6 +1,6 @@
 {
-  "label": "Rust LSP",
-  "tooltip": "Rust 语言支持（rust-analyzer）：点击查看配置与快捷键速查。",
+  "label": "Rust",
+  "tooltip": "Rust 完整开发套件已启用：含 rust-analyzer LSP、8 个代码片段与 Cargo.toml AI 规范。",
   "icon": "cpu",
   "tone": "accent"
 }

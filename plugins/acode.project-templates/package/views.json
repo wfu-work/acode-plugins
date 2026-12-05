@@ -1,14 +1,25 @@
 [
   {
-    "id": "template-modes",
-    "title": "模板写入策略说明",
-    "description": "所有模板均安全写入当前本地工作区根目录，拒绝符号链接。",
+    "id": "devops-cheatsheet",
+    "title": "Docker & CI/CD 速查表",
+    "description": "常用容器调试命令与内置 Dockerfile / GitHub Actions 片段前缀。",
     "kind": "cheatsheet",
     "items": [
-      { "key": ".editorconfig", "value": "仅在不存在时新建（create_only）" },
-      { "key": "Dockerfile", "value": "仅在不存在时新建（create_only）" },
-      { "key": ".dockerignore", "value": "存在时安全追加，不存在时新建（append）" },
-      { "key": "LICENSE", "value": "仅在不存在时新建（create_only）" }
+      { "key": "docker build --progress=plain .", "value": "输出完整构建日志定位缓存失效步骤" },
+      { "key": "docker compose up -d --build", "value": "重建镜像并在后台启动编排服务" },
+      { "key": "dfnode / dfgo / dfpy / dfhealth", "value": "Dockerfile 多阶段镜像与健康探针片段" },
+      { "key": "ghci / ghrust / ghmatrix / dcsvc", "value": "GitHub Actions CI 与 Compose YAML 片段" }
+    ]
+  },
+  {
+    "id": "template-modes",
+    "title": "模板写入策略说明",
+    "description": "所有模板均安全写入当前本地工作区根目录，拒绝跟随符号链接。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": ".editorconfig / LICENSE / ci.yml", "value": "仅在不存在时新建（create_only）" },
+      { "key": "Dockerfile / docker-compose.yml", "value": "仅在不存在时新建，支持 Rust 与 Node.js 多阶段构建" },
+      { "key": ".dockerignore", "value": "存在时安全追加，不存在时新建（append）" }
     ]
   }
 ]

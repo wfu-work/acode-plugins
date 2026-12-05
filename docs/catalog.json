@@ -82,25 +82,6 @@
       "readme": "# Catppuccin Mocha\n\n广受开发者喜爱的柔和粉彩深色主题（Mocha 色板），以温润的深灰底色搭配和谐的丁香紫、水蓝与蜜桃橙语法高亮，大幅减轻长时间阅读的视觉疲劳。\n\n## 配色亮点\n\n- **柔和底色**：编辑区 `#1E1E2E`、侧栏 `#181825`、卡片浮层 `#313244`。\n- **粉彩语法**：关键字 `#CBA6F7`、函数 `#89B4FA`、字符串 `#A6E3A1`、类型 `#F9E2AF`、常量/数值 `#FAB387`。\n- **完整生态**：覆盖编辑器、侧栏、终端与 Git 变更状态色。"
     },
     {
-      "id": "acode.devops-pack",
-      "name": "Docker & CI/CD 工程套件",
-      "summary": "提供多阶段 Dockerfile、Docker Compose 与 GitHub Actions 工作流文件模板与高频片段，帮助项目快速搭建容器化与自动化持续集成。",
-      "version": "1.0.0",
-      "sha256": "2012b0fa0ce62cf6c8f5e47ee2115249705dbf0fb3d6fd5c0c657999b49f1a30",
-      "capabilities": [
-        "snippets",
-        "file_templates",
-        "configuration",
-        "views"
-      ],
-      "size_bytes": 9872,
-      "author": "acode",
-      "license": "MIT",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0284C7\"/>\n      <stop offset=\"100%\" stop-color=\"#0F4C81\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <rect x=\"13\" y=\"25\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#E0F2FE\"/>\n  <rect x=\"24\" y=\"25\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#BAE6FD\"/>\n  <rect x=\"35\" y=\"25\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#E0F2FE\"/>\n  <rect x=\"24\" y=\"15\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#7DD3FC\"/>\n  <rect x=\"35\" y=\"15\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#BAE6FD\"/>\n  <path d=\"M10 36.5H49.5C52.5 36.5 54.5 34.5 55.2 32C55.8 36 54.5 41.2 50 45C45.5 48.8 39 50.5 30.5 50.5C18.5 50.5 11.2 44.8 10 36.5Z\" fill=\"#FFFFFF\"/>\n  <circle cx=\"44\" cy=\"42\" r=\"2.2\" fill=\"#0369A1\"/>\n</svg>",
-      "readme": "# Docker & CI/CD 工程套件\n\n面向容器化部署与 GitHub Actions 自动化流水线的模板与片段集合，覆盖 Node.js、Go、Python、Rust 多阶段镜像与缓存优化 CI 配置。\n\n## 内置能力\n\n- **一键文件模板**：\n  - `Dockerfile`（Node.js 22 多阶段构建，非 root 用户运行）\n  - `docker-compose.yml`（含健康检查、重启策略与卷挂载）\n  - `.dockerignore`（安全追加敏感文件与缓存排除规则）\n  - `ci.yml`（GitHub Actions 并发取消、依赖缓存与 lint/test 流水线，生成后可移至 `.github/workflows/ci.yml`）\n- **高频片段（`dockerfile` / `yaml`）**：多阶段 Go/Python/Node 镜像、健康探针 `HEALTHCHECK`、GitHub Actions 矩阵构建、Rust Cargo 缓存与 Tag 发布流程。\n\n## 安全说明\n\n- 纯声明式数据插件，不执行任何 Docker 或外部命令。\n- 模板采用 `create_only` 或 `append` 模式，不覆盖项目已有配置。"
-    },
-    {
       "id": "acode.file-icons",
       "name": "Tinted File Icons",
       "summary": "为资源管理器、标签栏、快速打开与搜索结果提供矢量彩色文件与目录图标，支持深色与浅色主题自适应。",
@@ -115,25 +96,6 @@
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#1A2639\"/>\n      <stop offset=\"100%\" stop-color=\"#101826\"/>\n    </linearGradient>\n    <linearGradient id=\"folder\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#F6C96E\"/>\n      <stop offset=\"100%\" stop-color=\"#D9983A\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#6384B0\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <rect x=\"17\" y=\"12\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#4DA3FF\"/>\n  <rect x=\"28\" y=\"10\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#42B883\"/>\n  <rect x=\"35\" y=\"15\" width=\"14\" height=\"20\" rx=\"3\" fill=\"#FF7849\"/>\n  <path d=\"M11 26C11 23.8 12.8 22 15 22H26.5L30.5 26H49C51.2 26 53 27.8 53 30V47C53 49.2 51.2 51 49 51H15C12.8 51 11 49.2 11 47V26Z\" fill=\"url(#folder)\"/>\n  <path d=\"M11 30H53\" stroke=\"#FFF2C6\" stroke-opacity=\"0.4\" stroke-width=\"1.4\"/>\n  <rect x=\"18\" y=\"36\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#182130\" fill-opacity=\"0.55\"/>\n  <rect x=\"18\" y=\"42\" width=\"12\" height=\"3\" rx=\"1.5\" fill=\"#182130\" fill-opacity=\"0.4\"/>\n</svg>",
       "readme": "# Tinted File Icons\n\n全工作台矢量（SVG）彩色文件与目录图标主题，在高 DPI 与任意界面缩放比例下保持锐利清晰，同时内置深色与浅色主题自适应变体。\n\n## 生效范围\n- **资源管理器**：彩色区分文件类型与目录展开/折叠状态。\n- **编辑器标签栏**：标签页前置对应语言矢量图标，一眼区分多个打开文件。\n- **Quick Open 快速打开**：检索文件时实时显示文件类型图标。\n- **全局搜索结果**：按文件分组展示对应语言图标。\n\n## 覆盖语言与格式\n内置 Rust、Go、Java、TypeScript、JavaScript、Vue、Python、Markdown、JSON、配置文件（TOML/YAML/XML 等）以及深浅色自适应通用文件/目录图标。\n\n## 启用方法\n点击上方 **安装** 后，点击 **应用文件图标** 即可全工作台即时生效，无需重启；随时可点 **恢复默认图标** 或 **禁用** 回退。"
-    },
-    {
-      "id": "acode.git-workflow-pack",
-      "name": "Git 工作流 & PR 规范套件",
-      "summary": "跨语言通用的 Git 协作与发布套件：一键生成 PR/Changelog/.gitattributes 模板，注入 Conventional Commits 智能体规范，内置高频 Git 急救速查。",
-      "version": "1.0.0",
-      "sha256": "6db7e29f85bee2d2ae30cb9160a9ede22b1aa71301b2c2704035d0fec8b17acf",
-      "capabilities": [
-        "file_templates",
-        "agent_rules",
-        "configuration",
-        "views"
-      ],
-      "size_bytes": 9462,
-      "author": "acode",
-      "license": "MIT",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#F97316\"/>\n      <stop offset=\"100%\" stop-color=\"#C2410C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <g fill=\"none\" stroke=\"#FFF7ED\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <circle cx=\"22\" cy=\"18\" r=\"5\" fill=\"#FFF7ED\" fill-opacity=\"0.22\"/>\n    <circle cx=\"22\" cy=\"46\" r=\"5\" fill=\"#FFF7ED\" fill-opacity=\"0.22\"/>\n    <circle cx=\"43\" cy=\"24\" r=\"5\" fill=\"#FFF7ED\" fill-opacity=\"0.22\"/>\n    <path d=\"M22 23V41\"/>\n    <path d=\"M43 29C43 36.5 38 39 30.5 39C25.5 39 22 40.2 22 41\"/>\n  </g>\n</svg>",
-      "readme": "# Git 工作流 & PR 规范套件\n\n跨语言通用的 Git 工程协作插件，将提交规范、常用协作模板与高频急救命令直接集成到 acode 工作台中。\n\n## 核心能力\n- **4 个即用工程模板**：\n  - `PULL_REQUEST_TEMPLATE.md`（结构化 PR 描述与自查清单）\n  - `CHANGELOG.md`（Keep a Changelog + SemVer 初始日志）\n  - `.gitattributes`（跨平台统一 LF 与二进制保护规则，安全追加模式）\n  - `BUG_REPORT.md`（标准化缺陷复现报告模板）\n- **全局 AI 提交与安全规范**：启用后自动约束所有 AI 智能体采用 Conventional Commits、提交前核查敏感文件与 `diff --stat`，并禁止未经确认的破坏性历史重写。\n- **双速查视图**：内置「Git 高频操作与急救速查（`reflog` / `worktree` / `bisect` / `rebase -i`）」与「Conventional Commits 速查指南」。\n\n## 启用方法\n安装后在插件详情页即可一键生成任意模板文件，或随时打开速查表；AI 规范在启用状态下对所有 Git 仓库自动生效。"
     },
     {
       "id": "acode.github-light",
@@ -159,57 +121,44 @@
     },
     {
       "id": "acode.gitignore",
-      "name": "Git 忽略模板",
-      "summary": "离线选择 Go、Node、Python、Java、Maven、Rust 和 macOS 忽略模板，预览后新建或追加 .gitignore，不覆盖已有规则。",
-      "version": "1.1.1",
-      "sha256": "645040f37f20580f6af144ecb12620fcc9362e59eb614e360dfc826567a43ce5",
+      "name": "Git 工程与忽略套件",
+      "summary": "Git 全流程官方插件：离线预览追加 Go/Node/Python/Java/Rust/macOS .gitignore 模板，一键生成 PR/Changelog/.gitattributes 模板，附 Conventional Commits AI 规范与 Git 急救速查。",
+      "version": "2.0.0",
+      "sha256": "b1a998aec379cc509a4212566c4be981ba1dbe52e62cecfe5d323e346740d39e",
       "capabilities": [
-        "gitignore_templates"
+        "gitignore_templates",
+        "file_templates",
+        "agent_rules",
+        "configuration",
+        "views"
       ],
-      "size_bytes": 14364,
-      "author": "acode",
-      "license": "CC0-1.0",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#2D1C1B\"/>\n      <stop offset=\"100%\" stop-color=\"#181316\"/>\n    </linearGradient>\n    <linearGradient id=\"git\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FF6B4A\"/>\n      <stop offset=\"100%\" stop-color=\"#DE3F22\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#F05032\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <rect x=\"17.5\" y=\"17.5\" width=\"29\" height=\"29\" rx=\"5\" transform=\"rotate(45 32 32)\" fill=\"url(#git)\"/>\n  <path d=\"M25.5 18.5L38 31M31.5 24.5V41\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"31.5\" cy=\"24.5\" r=\"3.4\" fill=\"#FFFFFF\"/>\n  <circle cx=\"39\" cy=\"32\" r=\"3.4\" fill=\"#FFFFFF\"/>\n  <circle cx=\"31.5\" cy=\"41.5\" r=\"3.4\" fill=\"#FFFFFF\"/>\n</svg>",
-      "readme": "# Git 忽略模板\n\n完全离线的 `.gitignore` 规则模板库，内置 7 套常用开发生态模板，源自 GitHub 官方 `gitignore` 仓库（CC0-1.0 公共领域许可）。\n\n## 内置模板\n- **Go**（编译产物、测试二进制、工作区临时文件）\n- **Node**（`node_modules/`、打包产物、环境变量与缓存）\n- **Python**（`__pycache__/`、虚拟环境、打包与测试缓存）\n- **Java**（`.class`、`.jar`、日志与调试转储）\n- **Maven**（`target/`、构建标记与依赖报告）\n- **Rust**（`target/`、`Cargo.rs.bk` 等）\n- **macOS**（`.DS_Store`、AppleDouble `._*` 与 Spotlight 索引）\n\n## 使用方法\n1. 安装后即自动生效。\n2. 打开命令面板（`Cmd+Shift+P` / `Ctrl+Shift+P`）或点击「源代码管理 → …」菜单，执行 **Git：添加 .gitignore 模板**。\n3. 多选需要的模板，预览合并差异后确认写入，**仅追加缺失规则，绝不覆盖你已有的 `.gitignore` 内容**。"
-    },
-    {
-      "id": "acode.go",
-      "name": "Go 语言支持",
-      "summary": "使用本机 Go 和 gopls，支持定义/实现跳转、查找引用、悬停查看签名与 GoDoc、手动格式化和整理导入。",
-      "version": "1.1.1",
-      "sha256": "de34d2c30a3ecb1aef513f524858523557052addd7c6f9551b132018df9f787a",
-      "capabilities": [
-        "views",
-        "status_bar",
-        "language_server"
-      ],
-      "size_bytes": 4112,
+      "size_bytes": 21513,
       "author": "acode",
       "license": "MIT",
       "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0B2D3D\"/>\n      <stop offset=\"100%\" stop-color=\"#081822\"/>\n    </linearGradient>\n    <linearGradient id=\"cyan\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#5CE1F5\"/>\n      <stop offset=\"100%\" stop-color=\"#00ADD8\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#00ADD8\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <path d=\"M9 24H17M7 31H14M10 38H16\" stroke=\"#5CE1F5\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n  <path d=\"M35.5 26.2C34 22.8 30.8 20.8 27 20.8C21.2 20.8 17 25.4 17 31.8C17 38.2 21.2 42.8 27.3 42.8C32.4 42.8 36 39.5 36.4 33.8V31.8H27.6V35.6H31.8C31.2 37.8 29.5 39 27.3 39C23.7 39 21.3 36.1 21.3 31.8C21.3 27.5 23.8 24.6 27.2 24.6C29.4 24.6 31.1 25.7 31.9 27.7L35.5 26.2Z\" fill=\"url(#cyan)\"/>\n  <path d=\"M47.4 20.8C41.8 20.8 38 25.4 38 31.8C38 38.2 41.8 42.8 47.4 42.8C53 42.8 56.8 38.2 56.8 31.8C56.8 25.4 53 20.8 47.4 20.8ZM47.4 38.9C44.2 38.9 42.3 36.1 42.3 31.8C42.3 27.5 44.2 24.7 47.4 24.7C50.6 24.7 52.5 27.5 52.5 31.8C52.5 36.1 50.6 38.9 47.4 38.9Z\" fill=\"#E6FAFF\"/>\n</svg>",
-      "readme": "# Go 语言支持\n\n基于本机已安装的 Go 工具链与 `gopls`，为 Go 项目提供原生代码导航、类型悬停、代码格式化与导入整理能力。\n\n## 核心能力\n- **定义与实现跳转**：支持 `F12` 跳转到函数/类型/接口定义，以及查找接口实现与全部引用。\n- **签名与 GoDoc 悬停**：鼠标悬停在符号上即时预览函数签名、类型定义与 GoDoc 注释。\n- **格式化与整理导入**：按需执行标准 `gofmt` 格式化与自动补全/清理 `import`。\n- **内置命令速查表**：安装后在详情页直接展示常用快捷键与 `gopls` 诊断排查指引。\n\n## 快速启用步骤\n1. 确保本机已安装 Go 并安装 `gopls`：\n   ```sh\n   go install golang.org/x/tools/gopls@latest\n   ```\n2. 点击上方 **安装**，随后点击 **启用 Go 语言支持**。\n3. 打开包含 `go.mod` 或 `go.work` 的本地 Go 项目即可生效。"
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#2D1C1B\"/>\n      <stop offset=\"100%\" stop-color=\"#181316\"/>\n    </linearGradient>\n    <linearGradient id=\"git\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FF6B4A\"/>\n      <stop offset=\"100%\" stop-color=\"#DE3F22\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#F05032\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <rect x=\"17.5\" y=\"17.5\" width=\"29\" height=\"29\" rx=\"5\" transform=\"rotate(45 32 32)\" fill=\"url(#git)\"/>\n  <path d=\"M25.5 18.5L38 31M31.5 24.5V41\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"31.5\" cy=\"24.5\" r=\"3.4\" fill=\"#FFFFFF\"/>\n  <circle cx=\"39\" cy=\"32\" r=\"3.4\" fill=\"#FFFFFF\"/>\n  <circle cx=\"31.5\" cy=\"41.5\" r=\"3.4\" fill=\"#FFFFFF\"/>\n</svg>",
+      "readme": "# Git 工程与忽略套件\n\n将原 `Git 忽略模板` 与 `Git 工作流 & PR 规范套件` 整合为单一 Git 全流程官方插件，覆盖日常 `.gitignore` 管理、协作模板、AI 提交规范与高频急救命令。\n\n## 核心能力\n- **离线 `.gitignore` 模板库**：内置 Go、Node、Python、Java、Maven、Rust 与 macOS 忽略规则，支持预览后新建或安全追加，绝不覆盖已有条目。\n- **4 个协作工程模板**：一键安全创建 `PULL_REQUEST_TEMPLATE.md`、`CHANGELOG.md`（Keep a Changelog）、`.gitattributes`（跨平台统一 LF 与二进制保护）与 `BUG_REPORT.md`。\n- **全局 AI 提交与历史安全规范**：自动约束所有 AI 智能体采用 Conventional Commits，提交前检查 `git status`/`diff --stat` 防止密钥或调试代码误入，禁止未经确认的破坏性历史重写。\n- **双速查视图**：内嵌「Git 高频操作与急救速查（`reflog` / `worktree` / `bisect` / `rebase -i`）」与「Conventional Commits 速查指南」。\n\n## 启用方法\n点击上方 **安装** 即可在插件详情页使用全部忽略模板、工程模板与速查表；AI 提交规范在启用状态下对所有 Git 仓库自动生效。"
     },
     {
-      "id": "acode.go-pack",
-      "name": "Go 工程与 Agent 套件",
-      "summary": "提供 10 个高频 Go 1.22+ 工程片段（表驱动单测、errgroup、HTTP 中间件、优雅退出），并在 go.mod 工作区自动注入地道 Go 与并发安全 AI 规范。",
-      "version": "1.0.0",
-      "sha256": "c9eff4150bbbeb4277da09fcefdcb85fcc06e512bdc174bf70f88436a3e07831",
+      "id": "acode.go",
+      "name": "Go 完整开发套件",
+      "summary": "Go 一站式官方插件：集成 gopls 全功能 LSP 导航与格式化、10 个 Go 1.22+ 工程片段、go.mod 自动触发的 AI 并发/错误规范与速查表。",
+      "version": "2.0.0",
+      "sha256": "a65f5820617fc886941b285c86ca4efab8614c8641fdc6d2c45621f231e7169f",
       "capabilities": [
         "snippets",
         "agent_rules",
         "configuration",
         "views",
-        "status_bar"
+        "status_bar",
+        "language_server"
       ],
-      "size_bytes": 10228,
+      "size_bytes": 11103,
       "author": "acode",
       "license": "MIT",
       "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0891B2\"/>\n      <stop offset=\"100%\" stop-color=\"#0F4C75\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <g fill=\"none\" stroke=\"#E0F7FA\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M10 26.5H16\" stroke-opacity=\"0.65\"/>\n    <path d=\"M8.5 32.5H14.5\" stroke-opacity=\"0.65\"/>\n    <path d=\"M11 38.5H16\" stroke-opacity=\"0.45\"/>\n    <path d=\"M35.5 24.8C34.2 22.8 31.8 21.5 29 21.5C24.2 21.5 20.8 25.4 20.8 32C20.8 38.6 24.2 42.5 29.2 42.5C33.8 42.5 36.8 39.4 36.8 34H30\"/>\n    <ellipse cx=\"47.2\" cy=\"32\" rx=\"7.6\" ry=\"10.2\" fill=\"#E0F7FA\" fill-opacity=\"0.14\"/>\n  </g>\n</svg>",
-      "readme": "# Go 工程与 Agent 套件\n\n为 Go 1.22+ 项目打造的开箱即用工程套件，与 `acode.go`（`gopls` 语言支持）无缝互补：涵盖日常高频代码片段、`go.mod` 自动触发的 AI 智能体工程规范以及命令行速查表。\n\n## 核心能力\n- **10 个地道 Go 代码片段**：\n  - `errw`（错误上下文 `%w` 包装）、`tdt`（表驱动单元测试）、`bench`（带分配统计的基准测试）\n  - `httph`（HTTP JSON 处理器）、`mw`（耗时日志中间件）、`sjson`（JSON 结构体）、`iface`（小接口）\n  - `ctxto`（超时 Context）、`egrp`（有界并发 `errgroup`）、`graceful`（信号优雅退出）\n- **AI 智能体自动规范**：检测到工作区存在 `go.mod` 时，自动向 Claude / Codex / Gemini / Qwen / Copilot 注入错误处理、并发安全与 `go test -race` 验收准则。\n- **工程配置与速查视图**：在插件页内可配置目标 Go 版本、静态分析工具，并随时查阅 `go test -race`、`benchmem`、`go mod tidy` 等常用命令。\n\n## 启用方法\n点击上方 **安装** 即刻生效；在任意 `.go` 文件中使用快捷键或命令面板即可展开代码片段，打开包含 `go.mod` 的项目即自动启用 AI 规范。"
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0B2D3D\"/>\n      <stop offset=\"100%\" stop-color=\"#081822\"/>\n    </linearGradient>\n    <linearGradient id=\"cyan\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#5CE1F5\"/>\n      <stop offset=\"100%\" stop-color=\"#00ADD8\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#00ADD8\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <path d=\"M9 24H17M7 31H14M10 38H16\" stroke=\"#5CE1F5\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n  <path d=\"M35.5 26.2C34 22.8 30.8 20.8 27 20.8C21.2 20.8 17 25.4 17 31.8C17 38.2 21.2 42.8 27.3 42.8C32.4 42.8 36 39.5 36.4 33.8V31.8H27.6V35.6H31.8C31.2 37.8 29.5 39 27.3 39C23.7 39 21.3 36.1 21.3 31.8C21.3 27.5 23.8 24.6 27.2 24.6C29.4 24.6 31.1 25.7 31.9 27.7L35.5 26.2Z\" fill=\"url(#cyan)\"/>\n  <path d=\"M47.4 20.8C41.8 20.8 38 25.4 38 31.8C38 38.2 41.8 42.8 47.4 42.8C53 42.8 56.8 38.2 56.8 31.8C56.8 25.4 53 20.8 47.4 20.8ZM47.4 38.9C44.2 38.9 42.3 36.1 42.3 31.8C42.3 27.5 44.2 24.7 47.4 24.7C50.6 24.7 52.5 27.5 52.5 31.8C52.5 36.1 50.6 38.9 47.4 38.9Z\" fill=\"#E6FAFF\"/>\n</svg>",
+      "readme": "# Go 完整开发套件\n\n将原 `Go 语言支持` 与 `Go 工程与 Agent 套件` 整合为单一官方套件，安装一个插件即可同时获得 `gopls` 全功能导航编辑、高频 Go 片段与 AI 工程规范。\n\n## 核心能力\n- **语言服务（`gopls`）**：支持定义/实现跳转、查找引用、悬停查看签名与 GoDoc、手动格式化文档与整理导入。\n- **10 个地道 Go 1.22+ 片段**：`errw`、`tdt`、`httph`、`mw`、`ctxto`、`egrp`、`sjson`、`iface`、`bench`、`graceful`。\n- **AI 智能体工程规范**：检测到工作区存在 `go.mod` 时自动注入显式 `%w` 错误包装、小接口设计、`context.Context` 生命周期与 `go test -race` 验收准则。\n- **配置与双速查视图**：支持设定目标 Go 工具链与静态分析工具偏好，并随时查阅 LSP 命令与工程命令。\n\n## 启用方法\n1. 点击上方 **安装**，即可立即使用 Go 片段与 AI 规范。\n2. 如需语言导航与格式化，请确认本机已安装 `go` 与 `gopls`（`go install golang.org/x/tools/gopls@latest`），然后在详情页点击 **启用 Go 语言服务**。"
     },
     {
       "id": "acode.java",
@@ -309,113 +258,64 @@
     },
     {
       "id": "acode.project-templates",
-      "name": "项目常用文件模板",
-      "summary": "一键在本地工作区安全生成 .editorconfig、多阶段 Dockerfile、.dockerignore、MIT LICENSE 与贡献指南，不覆盖已有文件。",
-      "version": "1.0.1",
-      "sha256": "7f21bd3a88a6a4f0ac0f42b723c59deaf218d780ce674282076e37b53465c820",
+      "name": "项目脚手架 & DevOps 套件",
+      "summary": "项目初始化与容器 CI 一体化套件：安全生成 .editorconfig、MIT LICENSE、Rust/Node 多阶段 Dockerfile、docker-compose.yml、.dockerignore 与 GitHub Actions CI，附 8 个 Docker/CI 片段与速查表。",
+      "version": "2.0.0",
+      "sha256": "71477e7893434d76ca12e520973c9616ce8a5d26ee51eb915a04ddc0146d0221",
       "capabilities": [
+        "snippets",
         "file_templates",
         "configuration",
         "views"
       ],
-      "size_bytes": 7004,
+      "size_bytes": 13749,
       "author": "acode",
       "license": "MIT",
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#132B36\"/>\n      <stop offset=\"100%\" stop-color=\"#0D1922\"/>\n    </linearGradient>\n    <linearGradient id=\"doc\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#7BD8E8\"/>\n      <stop offset=\"100%\" stop-color=\"#38BDF8\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#56C7DF\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <path d=\"M18 12H36L46 22V50C46 51.7 44.7 53 43 53H18C16.3 53 15 51.7 15 50V15C15 13.3 16.3 12 18 12Z\" fill=\"#193342\" stroke=\"url(#doc)\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/>\n  <path d=\"M36 12V22H46\" fill=\"#285168\" stroke=\"#7BD8E8\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n  <rect x=\"21\" y=\"27\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#7BD8E8\"/>\n  <rect x=\"21\" y=\"34\" width=\"14\" height=\"3\" rx=\"1.5\" fill=\"#A5F3FC\" fill-opacity=\"0.75\"/>\n  <rect x=\"21\" y=\"41\" width=\"11\" height=\"3\" rx=\"1.5\" fill=\"#A5F3FC\" fill-opacity=\"0.55\"/>\n  <circle cx=\"46\" cy=\"46\" r=\"9\" fill=\"#10B981\" stroke=\"#0D1922\" stroke-width=\"2.5\"/>\n  <path d=\"M46 41.8V50.2M41.8 46H50.2\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n</svg>",
-      "readme": "# 项目常用文件模板\n\n纯声明式 V2 项目文件脚手架模板包：一键在当前打开的本地工作区根目录安全生成常用工程配置文件，不运行任何外部脚本。\n\n## 内置模板\n- **`.editorconfig`** — 统一团队缩进、换行符（LF）与行尾空白规范\n- **多阶段 `Dockerfile`** — 精简构建层与运行层的容器镜像模板\n- **`.dockerignore`** — 过滤构建产物、依赖目录与敏感文件，加速构建\n- **MIT `LICENSE`** — 标准开源协议文件模板\n- **贡献指南 `CONTRIBUTING.md`** — PR 规范与本地校验说明\n\n## 安全写入保障\n- **仅新建模式（`create_only`）**：若目标文件已存在，拒绝覆盖以防误删你的配置。\n- **路径与符号链接防护**：仅允许单级安全文件名并拒绝符号链接逃逸，写入后自动在编辑器中打开。\n\n## 使用方法\n安装完成后，直接在详情页的 **文件模板** 区域点击对应模板右侧的 **应用** 按钮即可生成；也可在 **插件设置** 中自定义默认选项。"
+      "readme": "# 项目脚手架 & DevOps 套件\n\n将原 `项目常用文件模板` 与 `Docker & CI/CD 工程套件` 去重合并为单一官方插件，一站式提供新项目初始化脚手架、容器编排与 CI/CD 片段。\n\n## 核心能力\n- **7 个安全工程模板**（拒绝覆盖已有文件、拒绝符号链接）：\n  - 基础规范：`.editorconfig`、`LICENSE`（MIT）\n  - 容器与编排：`Dockerfile (Rust 多阶段)`、`Dockerfile (Node.js 多阶段)`、`docker-compose.yml`、`.dockerignore`（安全追加）\n  - 持续集成：`ci.yml`（GitHub Actions CI 骨架）\n- **8 个 Docker / YAML 代码片段**：\n  - Dockerfile：`dfnode`、`dfgo`、`dfpy`、`dfhealth`\n  - GitHub Actions / Compose：`ghci`、`ghrust`、`ghmatrix`、`dcsvc`\n- **偏好设置与双速查视图**：统一管理缩进风格、基础镜像偏好、非 root 约束，并随时查看 Docker/CI 常用命令与模板策略。\n\n## 启用方法\n点击上方 **安装** 即可在插件详情页一键生成各类工程文件，并在 `Dockerfile` / `.yml` / `.yaml` 文件中展开 DevOps 代码片段。"
     },
     {
       "id": "acode.python",
-      "name": "Python 语言支持",
-      "summary": "使用本机 Pyright 或 Basedpyright，为 Python 项目提供定义跳转、.pyi 类型存根定位与悬停类型提示。",
-      "version": "1.0.0",
-      "sha256": "cf65f04210ef8c16e67a47ea7b74a1102485442de79e54008e7ff88c4f49980b",
+      "name": "Python 完整开发套件",
+      "summary": "Python 一站式官方插件：集成 Pyright/Basedpyright 跳转悬停、9 个 Python 3.11+ 片段、类型注解与 Ruff/Pytest AI 规范及速查表。",
+      "version": "2.0.0",
+      "sha256": "d073ca36c26bea317085797bd7c249db72d258d9632c1ccf830ae8c6bcf49ca3",
       "capabilities": [
+        "snippets",
+        "agent_rules",
+        "configuration",
         "views",
         "status_bar",
         "language_server"
       ],
-      "size_bytes": 3376,
+      "size_bytes": 9306,
       "author": "acode",
       "license": "MIT",
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#059669\"/>\n      <stop offset=\"100%\" stop-color=\"#0D9488\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <rect x=\"10\" y=\"10\" width=\"44\" height=\"44\" rx=\"9\" fill=\"#042F2E\" fill-opacity=\"0.28\" stroke=\"#99F6E4\" stroke-opacity=\"0.45\" stroke-width=\"1.2\"/>\n  <text x=\"32\" y=\"42\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"24\" font-weight=\"800\" fill=\"#FFFFFF\">PY</text>\n</svg>",
-      "readme": "# Python 语言支持\n\n基于 `Pyright` 或 `Basedpyright` 的轻量原生 Python 语言服务插件，支持 `.py` 源码与 `.pyi` 类型存根的快速跳转和悬停类型提示。\n\n## 核心能力\n\n- **精准定义跳转**：在 `.py` / `.pyi` 中按 `F12` 或 `Cmd/Ctrl + 点击` 跳转到类、方法、模块与类型存根定义。\n- **静态类型悬停**：鼠标悬停显示函数签名、参数/返回值类型推断与 Docstring 文档。\n- **零侵入只读分析**：自动定位 `pyproject.toml` / `pyrightconfig.json` / `requirements.txt` 根目录，不执行项目脚本。\n\n## 准备步骤\n\n1. 在插件详情页点击 **启用 Python 语言支持**，查看专用工具目录路径。\n2. 安装语言服务（任选其一）：\n   - 隔离安装：`npm --prefix <专用目录> install pyright`\n   - 或全局安装：`pipx install basedpyright` / `uv tool install basedpyright` / `npm i -g pyright`\n3. 打开本地 Python 项目即可体验。"
+      "readme": "# Python 完整开发套件\n\n将原 `Python 语言支持` 与 `Python 工程与 Agent 套件` 整合为单一官方插件，覆盖静态类型跳转、高频 Python 3.11+ 片段与 AI 工程规范。\n\n## 核心能力\n- **语言服务（`Pyright` / `Basedpyright`）**：支持 `.py` / `.pyi` 定义跳转与悬停类型/Docstring 提示，优先从隔离工具目录加载 `pyright`，并安全回退至 `PATH` / `~/.local/bin` 中的 `basedpyright-langserver` 或 `pyright-langserver`。\n- **9 个 Python 3.11+ 片段**：`dcls`、`afn`、`pfix`、`pparam`、`fapi`、`pmodel`、`logsetup`、`cli`、`readjson`。\n- **AI 智能体规范**：检测到 `pyproject.toml` / `requirements.txt` 自动注入现代类型注解（`X | None`、`list[str]`）、UTF-8 文件读写及 Ruff / Pytest 验收准则。\n- **配置与双速查表**：支持配置目标 Python 版本与环境管理工具（`uv`/`poetry`/`pip-venv`/`conda`）。\n\n## 启用方法\n1. 点击上方 **安装**，即可立即使用 Python 片段与 AI 规范。\n2. 如需定义跳转与悬停提示，在详情页点击 **启用 Python 语言服务**，并确认已安装 `pyright` 或 `basedpyright`。"
     },
     {
-      "id": "acode.python-pack",
-      "name": "Python 工程与 Agent 套件",
-      "summary": "提供高频 Python 3.11+ 代码片段（dataclass、asyncio、pytest、FastAPI、Pydantic），并在 Python 工作区自动注入类型注解与测试验收规范。",
-      "version": "1.0.0",
-      "sha256": "b51600f3614cd253cad5e190e6edaf2c9ba0a30e6357cfe1523e39825d0e0cc0",
+      "id": "acode.rust",
+      "name": "Rust 完整开发套件",
+      "summary": "Rust 一站式官方插件：集成 rust-analyzer 定义跳转与悬停文档、8 个常用代码片段、Cargo.toml 自动触发的 AI 工程规范与速查表。",
+      "version": "2.0.0",
+      "sha256": "ef6912303a5bce447e0f412bf5146a6153b53001f6583a727935170075a7d7c4",
       "capabilities": [
         "snippets",
         "agent_rules",
         "configuration",
-        "views",
-        "status_bar"
-      ],
-      "size_bytes": 9074,
-      "author": "acode",
-      "license": "MIT",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#1E3A5F\"/>\n      <stop offset=\"100%\" stop-color=\"#0F172A\"/>\n    </linearGradient>\n    <linearGradient id=\"pyBlue\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#60A5FA\"/>\n      <stop offset=\"100%\" stop-color=\"#2563EB\"/>\n    </linearGradient>\n    <linearGradient id=\"pyGold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FDE047\"/>\n      <stop offset=\"100%\" stop-color=\"#F59E0B\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#60A5FA\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/>\n  <path d=\"M31.5 12C22.2 12 22.8 16 22.8 16V21.5H32V23.2H18.8C18.8 23.2 13 22.5 13 31.8C13 41 18 40.7 18 40.7H21.2V36C21.2 36 21 31 26.2 31H35.3C35.3 31 40.2 31.1 40.2 26.2V17.4C40.2 17.4 41 12 31.5 12Z\" fill=\"url(#pyBlue)\"/>\n  <circle cx=\"26.8\" cy=\"17.2\" r=\"2\" fill=\"#FFFFFF\"/>\n  <path d=\"M32.5 52C41.8 52 41.2 48 41.2 48V42.5H32V40.8H45.2C45.2 40.8 51 41.5 51 32.2C51 23 46 23.3 46 23.3H42.8V28C42.8 28 43 33 37.8 33H28.7C28.7 33 23.8 32.9 23.8 37.8V46.6C23.8 46.6 23 52 32.5 52Z\" fill=\"url(#pyGold)\"/>\n  <circle cx=\"37.2\" cy=\"46.8\" r=\"2\" fill=\"#0F172A\"/>\n</svg>",
-      "readme": "# Python 工程与 Agent 套件\n\n为现代 Python 3.11+、FastAPI 与自动化测试项目提供高频代码片段、AI Agent 工程规范及工具链速查表。\n\n## 核心能力\n\n- **高频代码片段（`.py`）**：`dataclass(slots=True)`、异步并发 `asyncio.gather`、`pytest` fixture 与参数化测试、FastAPI 路由、Pydantic 模型、日志配置、`argparse` 命令行与 `pathlib` 文件读写。\n- **AI Agent 工程规范**：打开含 `pyproject.toml` 或 `requirements.txt` 的工作区时自动注入：\n  - 优先使用内置泛型（`list[str]`、`T | None`）与完整函数签名类型注解；\n  - 避免裸 `except:`，显式处理异常与资源上下文（`with`）；\n  - 修改后建议运行 `ruff check` 与 `pytest` 验证。\n\n## 使用方式\n\n- 在 `.py` 文件中通过命令面板「插入代码片段」搜索前缀（如 `dcls`、`afn`、`pfix`、`pparam`、`fapi`、`pmodel`）。\n- 点击状态栏 `Python Guard` 徽章可随时查看命令速查与配置偏好。"
-    },
-    {
-      "id": "acode.rust",
-      "name": "Rust 语言支持",
-      "summary": "使用本机 rust-analyzer，为 Cargo 工作区与包提供定义跳转、悬停类型签名与文档提示。",
-      "version": "1.0.0",
-      "sha256": "5fc463cf40db062b4e42c0f55def874d5cdb1fe240d6aed7c7f5749aeb10d07e",
-      "capabilities": [
         "views",
         "status_bar",
         "language_server"
       ],
-      "size_bytes": 3222,
+      "size_bytes": 8911,
       "author": "acode",
       "license": "MIT",
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#EA580C\"/>\n      <stop offset=\"100%\" stop-color=\"#9A3412\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"19\" fill=\"none\" stroke=\"#FED7AA\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"13.5\" fill=\"#1C1917\" stroke=\"#FDBA74\" stroke-width=\"1.5\"/>\n  <text x=\"32\" y=\"37.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#FFFFFF\">RS</text>\n</svg>",
-      "readme": "# Rust 语言支持\n\n为包含 `Cargo.toml` 的本地 Rust 项目与多成员 Cargo Workspace 提供原生定义跳转与悬停类型提示。\n\n## 核心能力\n\n- **跨模块与依赖定义跳转**：在 `.rs` 文件中按 `F12` 或 `Cmd/Ctrl + 点击` 符号，直达函数、结构体、Trait、Impl 与本地依赖定义。\n- **悬停签名与文档**：鼠标悬停即可查看推断类型、泛型签名与 Rustdoc 说明。\n- **安全只读分析**：默认关闭不受信项目的 `build.rs` 与宏脚本执行，仅读取源码与本地已缓存依赖。\n\n## 准备步骤\n\n1. 在终端安装本机 `rust-analyzer`：`rustup component add rust-analyzer`（或通过 Homebrew 安装）。\n2. 在插件详情页或本地插件卡片点击 **启用 Rust 语言支持**。\n3. 打开包含 `Cargo.toml` 的本地 Rust 项目即可体验。"
-    },
-    {
-      "id": "acode.rust-agent-guide",
-      "name": "Rust Agent 工程规范",
-      "summary": "在 Rust 工作区（Cargo.toml）中自动为 AI Agent 注入错误处理、Clippy 零告警与测试验收规范，附带工程检查表与状态栏提示。",
-      "version": "1.0.1",
-      "sha256": "b982fa38fb2abf86f5d9162173b41c2d8fb54df52236f60a0bb1f9a65b089525",
-      "capabilities": [
-        "agent_rules",
-        "configuration",
-        "views",
-        "status_bar"
-      ],
-      "size_bytes": 5493,
-      "author": "acode",
-      "license": "MIT",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#281A3D\"/>\n      <stop offset=\"100%\" stop-color=\"#140F24\"/>\n    </linearGradient>\n    <linearGradient id=\"shield\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#A78BFA\"/>\n      <stop offset=\"100%\" stop-color=\"#6D4AFF\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#A78BFA\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <path d=\"M32 12L48 18.2V31.5C48 41.8 41.2 49 32 52.5C22.8 49 16 41.8 16 31.5V18.2L32 12Z\" fill=\"url(#shield)\" fill-opacity=\"0.22\" stroke=\"url(#shield)\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/>\n  <path d=\"M24.5 32.5L29.5 37.5L40 26.5\" fill=\"none\" stroke=\"#5EEAD4\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M47 11L48.6 14.8L52.5 16.4L48.6 18L47 21.8L45.4 18L41.5 16.4L45.4 14.8Z\" fill=\"#FBBF24\"/>\n</svg>",
-      "readme": "# Rust Agent 工程规范\n\n纯声明式 AI Agent 领域规则包：当你在 acode 中打开包含 `Cargo.toml` 的 Rust 工作区时，自动向 AI Agent 上下文注入团队级 Rust 工程规范，无需每次手动重复提示。\n\n## 核心能力\n- **按工作区智能触发**：仅在命中 `Cargo.toml` 时自动生效，非 Rust 项目零上下文污染。\n- **工程质量红线**：约束错误处理（优先 `?` 与明确上下文、避免生产代码盲目 `.unwrap()`）、`cargo clippy -- -D clippy::all` 零告警，以及核心改动附带单元测试。\n- **可定制声明式设置**：安装后可在详情页通过原生表单开关严格检查等级与测试偏好，自动持久化到 `settings.json`。\n- **状态栏徽章与速查视图**：启用后在底部状态栏显示规范提示，点击可快速查阅工程检查表；禁用插件后立即停止规则注入。"
-    },
-    {
-      "id": "acode.rust-snippets",
-      "name": "Rust 常用片段",
-      "summary": "快速插入带光标占位与自动缩进的 Rust 常用模板（单元测试、结构体、实现块、枚举、Result 函数等），附带语法速查表。",
-      "version": "1.1.1",
-      "sha256": "dc8b9ee2bd0daa8f0ea182688c4e10207258456ffd32fecb4f55830dd862062e",
-      "capabilities": [
-        "snippets",
-        "views"
-      ],
-      "size_bytes": 5846,
-      "author": "acode",
-      "license": "MIT",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#341D13\"/>\n      <stop offset=\"100%\" stop-color=\"#19100C\"/>\n    </linearGradient>\n    <linearGradient id=\"gear\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FF8C42\"/>\n      <stop offset=\"100%\" stop-color=\"#E85319\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#F47B3E\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"url(#gear)\" stroke-width=\"4\" stroke-dasharray=\"5.5 4.2\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"15.5\" fill=\"#23140E\" stroke=\"#FFB074\" stroke-opacity=\"0.5\" stroke-width=\"1.5\"/>\n  <path d=\"M25.5 26L19.5 32L25.5 38\" fill=\"none\" stroke=\"#FFE0C2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M38.5 26L44.5 32L38.5 38\" fill=\"none\" stroke=\"#FFE0C2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M34.2 24.5L29.8 39.5\" fill=\"none\" stroke=\"#FF8C42\" stroke-width=\"2.8\" stroke-linecap=\"round\"/>\n</svg>",
-      "readme": "# Rust 常用片段\n\n内置 8 个常用 Rust 代码模板，支持 `$1`/`$0` 多光标占位符与多行自动缩进对齐，插入后一次撤销即可完整回退。\n\n## 包含片段一览\n- `testfn` — 单元测试函数（`#[test] fn ...()`）\n- `testmod` — `#[cfg(test)] mod tests` 测试模块骨架\n- `structd` — 带常用 `#[derive(Debug, Clone)]` 的结构体定义\n- `implb` — `impl` 方法实现块\n- `enumd` — 带派生的枚举类型模板\n- `resultfn` — 返回 `anyhow::Result<T>` 的错误处理函数\n- `matchopt` — `Option` 匹配分支模板\n- `matchres` — `Result` 匹配分支模板\n\n## 使用方法\n1. 安装后即自动生效（无需额外开启）。\n2. 在任意 `.rs` 文件中按 `Cmd+Shift+P` / `Ctrl+Shift+P`（或 `F1`），运行 **插入代码片段**。\n3. 输入短名（如 `testfn`、`resultfn`）回车插入，自动选中首个占位符以便直接改名。"
+      "readme": "# Rust 完整开发套件\n\n将原 `Rust 语言支持`、`Rust 常用片段` 与 `Rust Agent 工程规范` 整合为单一官方套件，安装一个插件即可获得完整的 Rust 编码、导航与 AI 协作体验。\n\n## 核心能力\n- **语言服务（`rust-analyzer`）**：在 `.rs` 文件中提供 `F12` / `Cmd+点击` 定义跳转与鼠标悬停类型/文档提示，自动定位最外层 `[workspace]` `Cargo.toml`；只读隔离模式运行，不执行不可信构建脚本与过程宏。\n- **8 个常用 Rust 代码片段**：`testfn`、`testmod`、`struct`、`enum`、`impl`、`trait`、`resultfn`、`asyncfn`（支持 `$1`/`$0` 光标定位与自动缩进）。\n- **AI 智能体工程规范**：检测到工作区存在 `Cargo.toml` 时自动生效，约束生产路径避免 `.unwrap()`/`.expect()` 并执行 `rustfmt` / `clippy` / `cargo test` 验收。\n- **三合一速查表与偏好配置**：内置 LSP、代码片段与提交前检查清单，并可在详情页调整目标 Rust Edition 与严格 Clippy 门禁偏好。\n\n## 启用方法\n1. 点击上方 **安装**，即可立即使用 Rust 代码片段与 AI 工程规范。\n2. 如需定义跳转与悬停类型提示，请确认本机已安装 `rust-analyzer`（`rustup component add rust-analyzer`），然后在详情页点击 **启用 Rust 语言服务**。"
     },
     {
       "id": "acode.security-review-pack",
@@ -459,42 +359,25 @@
       "readme": "# Tokyo Night\n\n灵感源自东京夜景的深邃蓝紫主题，内置完整的 16 项语法高亮与状态色配置，适合高密度代码阅读与夜间开发。\n\n## 配色亮点\n\n- **背景层次**：编辑区 `#1A1B26`、侧栏 `#16161E`、浮层 `#24283B`，层次清晰不刺眼。\n- **语法区分**：关键字薰衣草紫 `#BB9AF7`、函数天蓝 `#7AA2F7`、字符串嫩绿 `#9ECE6A`、类型青蓝 `#7DCFFF`、数值暖橙 `#FF9E64`。\n- **即装即用**：安装后在插件详情页点击应用，或在「设置 → 外观」中直接切换。"
     },
     {
-      "id": "acode.ts-react-pack",
-      "name": "TypeScript / React 开发套件",
-      "summary": "提供高频 TypeScript 与 React（TSX）代码片段、Hooks/工具类型速查表，以及面向前端工作区的 AI Agent 严格类型与组件规范。",
-      "version": "1.0.0",
-      "sha256": "be00ccb4cefb941047701808314f6454f1ef3db2d7b691e296d8e8c79cfd2d6d",
+      "id": "acode.typescript",
+      "name": "TypeScript / React 完整套件",
+      "summary": "TS / JS / React 一站式官方插件：集成 typescript-language-server 跳转悬停、10 个 TS/React 片段、严格类型与 Hooks AI 规范及速查表。",
+      "version": "2.0.0",
+      "sha256": "4ec94a59e00656e4ac31769df89d1c47a9d49d7004f0e8e27d81717b3bffb462",
       "capabilities": [
         "snippets",
         "agent_rules",
         "configuration",
         "views",
-        "status_bar"
-      ],
-      "size_bytes": 8988,
-      "author": "acode",
-      "license": "MIT",
-      "min_acode_version": "1.0.0",
-      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0EA5E9\"/>\n      <stop offset=\"100%\" stop-color=\"#1D4ED8\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <ellipse cx=\"32\" cy=\"30\" rx=\"19\" ry=\"7.5\" fill=\"none\" stroke=\"#E0F2FE\" stroke-width=\"2.2\"/>\n  <ellipse cx=\"32\" cy=\"30\" rx=\"19\" ry=\"7.5\" fill=\"none\" stroke=\"#BAE6FD\" stroke-width=\"2.2\" transform=\"rotate(60 32 30)\"/>\n  <ellipse cx=\"32\" cy=\"30\" rx=\"19\" ry=\"7.5\" fill=\"none\" stroke=\"#BAE6FD\" stroke-width=\"2.2\" transform=\"rotate(120 32 30)\"/>\n  <circle cx=\"32\" cy=\"30\" r=\"3.8\" fill=\"#FFFFFF\"/>\n  <rect x=\"35\" y=\"42\" width=\"21\" height=\"14\" rx=\"4\" fill=\"#0F172A\" stroke=\"#7DD3FC\" stroke-width=\"1.4\"/>\n  <text x=\"45.5\" y=\"52.3\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#38BDF8\">TS</text>\n</svg>",
-      "readme": "# TypeScript / React 开发套件\n\n面向现代 TypeScript、React 与全栈前端工作区的一体化效率插件，整合高频代码片段、AI Agent 严格类型规范与速查表。\n\n## 核心能力\n\n- **TypeScript 片段（`.ts`）**：类型安全 `fetch` 封装、判别联合类型、Zod Schema 校验、Vitest 单元测试与工具类型定义。\n- **React 片段（`.tsx`）**：函数组件与 Props 接口、`useState`、带清理函数的 `useEffect`、`useMemo` 与自定义 Hook。\n- **AI Agent 工程规范**：打开含 `package.json` 或 `tsconfig.json` 的工作区时自动注入：\n  - 禁止滥用 `any` 与不安全类型断言，优先 `unknown` + 类型收窄；\n  - 规范 React Hooks 依赖、状态不可变更新与副作用清理；\n  - 修改后建议执行 `tsc --noEmit` 与测试验证。\n\n## 使用方式\n\n- 在 `.ts` 或 `.tsx` 文件中打开命令面板执行「插入代码片段」，按前缀（如 `rfc`、`ust`、`uef`、`hook`、`fetchjson`）快速插入。\n- 点击底部状态栏 `TS / React` 徽章可随时返回本详情页查阅速查表与配置项。"
-    },
-    {
-      "id": "acode.typescript",
-      "name": "TypeScript / JS 语言支持",
-      "summary": "使用本机 typescript-language-server，为 TS、TSX、JS 与 JSX 项目提供定义跳转、类型声明定位与悬停提示。",
-      "version": "1.0.0",
-      "sha256": "c07df5130617ff23247e0c613c386cac30085847225176200fd40663aab41535",
-      "capabilities": [
-        "views",
         "status_bar",
         "language_server"
       ],
-      "size_bytes": 3449,
+      "size_bytes": 9470,
       "author": "acode",
       "license": "MIT",
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#3178C6\"/>\n      <stop offset=\"100%\" stop-color=\"#1E40AF\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <rect x=\"9\" y=\"9\" width=\"46\" height=\"46\" rx=\"9\" fill=\"#0F172A\" fill-opacity=\"0.22\" stroke=\"#93C5FD\" stroke-opacity=\"0.45\" stroke-width=\"1.2\"/>\n  <text x=\"35\" y=\"45\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"25\" font-weight=\"800\" fill=\"#FFFFFF\">TS</text>\n</svg>",
-      "readme": "# TypeScript / JS 语言支持\n\n面向 TypeScript（`.ts` / `.tsx` / `.mts` / `.cts`）与 JavaScript（`.js` / `.jsx` / `.mjs` / `.cjs`）项目的原生 LSP 导航插件。\n\n## 核心能力\n\n- **跨文件定义与类型声明跳转**：按 `F12` 或 `Cmd/Ctrl + 点击` 跳转到组件、函数、接口及 `.d.ts` 类型声明。\n- **悬停类型推断与 JSDoc**：鼠标悬停即时显示推导出的 TypeScript 类型与注释。\n- **安全隔离工具链**：优先从 acode 专用隔离工具目录加载，也兼容本机 PATH 全局安装的 `typescript-language-server`，绝不执行工作区 `node_modules` 中的未知脚本。\n\n## 准备步骤\n\n1. 在插件详情页点击 **启用 TypeScript 语言支持**，查看专用工具目录路径。\n2. 安装语言服务（二选一）：\n   - 隔离安装：`npm --prefix <专用目录> install typescript-language-server typescript`\n   - 或全局安装：`npm i -g typescript-language-server typescript`\n3. 打开本地 TS / JS 项目即可体验。"
+      "readme": "# TypeScript / React 完整套件\n\n将原 `TypeScript / JS 语言支持` 与 `TypeScript / React 开发套件` 整合为单一官方插件，覆盖语言服务、高频代码片段与 AI 工程规范。\n\n## 核心能力\n- **语言服务（`typescript-language-server`）**：支持 `.ts` / `.tsx` / `.mts` / `.cts` / `.js` / `.jsx` / `.mjs` / `.cjs` 的定义跳转、类型声明定位与鼠标悬停签名提示；支持隔离工具目录或全局安全 PATH 发现，关闭自动类型抓取。\n- **10 个 TS / React 片段**：`rfc`、`ust`、`uef`、`umemo`、`hook`、`fetchjson`、`union`、`zschema`、`vtest`、`narrow`。\n- **AI 智能体规范**：检测到 `tsconfig.json` / `package.json` 自动注入严格类型约束（避免 `any`、使用类型守卫与 `tsc --noEmit`）及 React Hooks 清理规范。\n- **配置与双速查表**：支持配置偏好包管理器与严格模式，内置 LSP 与类型工具速查。\n\n## 启用方法\n1. 点击上方 **安装**，即可立即使用 TS / TSX 代码片段与 AI 规范。\n2. 如需定义跳转与悬停提示，在详情页点击 **启用 TypeScript 语言服务**，并按页面提示在隔离目录或全局安装 `typescript-language-server` 与 `typescript`。"
     },
     {
       "id": "acode.vue",

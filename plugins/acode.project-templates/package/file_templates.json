@@ -8,6 +8,14 @@
     "body": "root = true\n\n[*]\ncharset = utf-8\nend_of_line = lf\ninsert_final_newline = true\ntrim_trailing_whitespace = true\nindent_style = space\nindent_size = 4\n\n[*.{json,yml,yaml,toml,ts,tsx,js,jsx,vue,html,css}]\nindent_size = 2\n\n[Makefile]\nindent_style = tab\n"
   },
   {
+    "id": "mit-license",
+    "name": "MIT License",
+    "description": "生成标准 MIT 开源协议文件（仅在尚无 LICENSE 时创建）。",
+    "default_filename": "LICENSE",
+    "mode": "create_only",
+    "body": "MIT License\n\nCopyright (c) 2026 Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\n"
+  },
+  {
     "id": "dockerfile-rust",
     "name": "Dockerfile (Rust 多阶段)",
     "description": "使用 rust:slim 构建并拷贝产物至精简 debian-slim 运行镜像。",
@@ -16,19 +24,35 @@
     "body": "FROM rust:1-slim AS builder\nWORKDIR /app\nCOPY Cargo.toml Cargo.lock ./\nCOPY src ./src\nRUN cargo build --release --locked\n\nFROM debian:bookworm-slim\nWORKDIR /app\nCOPY --from=builder /app/target/release/app /usr/local/bin/app\nENTRYPOINT [\"/usr/local/bin/app\"]\n"
   },
   {
-    "id": "dockerignore",
-    "name": "Docker Ignore",
-    "description": "追加常见的构建目录与密钥忽略规则，减小镜像上下文体积。",
-    "default_filename": ".dockerignore",
-    "mode": "append",
-    "body": ".git\n.gitignore\ntarget/\nnode_modules/\ndist/\nbuild/\n.env\n.env.*\n*.log\n"
+    "id": "dockerfile-node",
+    "name": "Dockerfile (Node.js 多阶段)",
+    "description": "生成 Node.js 22 多阶段生产镜像 Dockerfile，默认使用非 root 用户。",
+    "default_filename": "Dockerfile",
+    "mode": "create_only",
+    "body": "FROM node:22-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM node:22-alpine\nWORKDIR /app\nENV NODE_ENV=production\nUSER node\nCOPY --from=builder /app/dist ./dist\nCOPY --from=builder /app/package*.json ./\nRUN npm ci --omit=dev\nEXPOSE 3000\nCMD [\"node\", \"dist/index.js\"]\n"
   },
   {
-    "id": "mit-license",
-    "name": "MIT License",
-    "description": "生成标准 MIT 开源协议文件（仅在尚无 LICENSE 时创建）。",
-    "default_filename": "LICENSE",
+    "id": "docker-compose",
+    "name": "docker-compose.yml",
+    "description": "生成带服务构建、环境变量与重启策略的基础 Compose 编排文件。",
+    "default_filename": "docker-compose.yml",
     "mode": "create_only",
-    "body": "MIT License\n\nCopyright (c) 2026 Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\n"
+    "body": "services:\n  app:\n    build: .\n    ports:\n      - \"3000:3000\"\n    environment:\n      NODE_ENV: production\n    restart: unless-stopped\n"
+  },
+  {
+    "id": "dockerignore",
+    "name": ".dockerignore 安全规则",
+    "description": "追加常见的构建缓存、Git 目录、虚拟环境与密钥忽略规则，减小镜像上下文体积。",
+    "default_filename": ".dockerignore",
+    "mode": "append",
+    "body": ".git\n.github\n.gitignore\ntarget/\nnode_modules/\ndist/\nbuild/\n.venv\n__pycache__\n.env\n.env.*\n*.log\n"
+  },
+  {
+    "id": "github-ci-workflow",
+    "name": "ci.yml (GitHub Actions CI)",
+    "description": "生成通用 GitHub Actions CI 工作流（生成后可移至 .github/workflows/ci.yml）。",
+    "default_filename": "ci.yml",
+    "mode": "create_only",
+    "body": "name: CI\n\non:\n  push:\n    branches: [main]\n  pull_request:\n\nconcurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  check:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - name: Lint and Test\n        run: echo \"Replace with project lint & test commands\"\n"
   }
 ]

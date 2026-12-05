@@ -1,6 +1,0 @@
-{
-  "label": "Rust Guard",
-  "tooltip": "Rust Agent 工程规范已启用：在含 Cargo.toml 的工作区自动注入 AI 规则。",
-  "icon": "sparkles",
-  "tone": "accent"
-}

@@ -1,6 +1,6 @@
 {
-  "label": "Go (gopls)",
-  "tooltip": "Go 语言支持插件已启用，点击查看详情与命令速查。",
+  "label": "Go",
+  "tooltip": "Go 完整开发套件已启用：含 gopls 语言服务、10 个 Go 片段与 go.mod AI 规范。",
   "icon": "cpu",
   "tone": "accent"
 }

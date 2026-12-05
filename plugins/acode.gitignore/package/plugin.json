@@ -1,14 +1,18 @@
 {
   "api_version": 2,
   "id": "acode.gitignore",
-  "name": "Git 忽略模板",
-  "version": "1.1.1",
-  "summary": "离线选择 Go、Node、Python、Java、Maven、Rust 和 macOS 忽略模板，预览后新建或追加 .gitignore，不覆盖已有规则。",
+  "name": "Git 工程与忽略套件",
+  "version": "2.0.0",
+  "summary": "Git 全流程官方插件：离线预览追加 Go/Node/Python/Java/Rust/macOS .gitignore 模板，一键生成 PR/Changelog/.gitattributes 模板，附 Conventional Commits AI 规范与 Git 急救速查。",
   "author": "acode",
-  "license": "CC0-1.0",
+  "license": "MIT",
   "icon": "assets/icon.svg",
   "readme": "README.md",
   "min_acode_version": "1.0.0",
-  "categories": ["Templates"],
-  "gitignore_templates": "templates.json"
+  "categories": ["Templates", "AI"],
+  "gitignore_templates": "templates.json",
+  "file_templates": "file_templates.json",
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
+  "views": "views.json"
 }

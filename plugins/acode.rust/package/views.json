@@ -10,5 +10,29 @@
       { "key": "安装 rust-analyzer", "value": "rustup component add rust-analyzer" },
       { "key": "Workspace 识别", "value": "自动向上定位最外层 [workspace] Cargo.toml" }
     ]
+  },
+  {
+    "id": "snippet-cheatsheet",
+    "title": "Rust 片段速查表",
+    "description": "在 .rs 文件中打开命令面板选择「插入代码片段」，输入以下短名筛选。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "testfn / testmod", "value": "单元测试函数与 #[cfg(test)] mod tests 模块" },
+      { "key": "struct / enum", "value": "带常用 #[derive(...)] 派生的结构体与枚举" },
+      { "key": "impl / trait", "value": "impl 实现块（含 new 构造函数）与 Trait 接口定义" },
+      { "key": "resultfn / asyncfn", "value": "返回 anyhow::Result<()> 的同步与异步函数骨架" }
+    ]
+  },
+  {
+    "id": "rust-checklist",
+    "title": "Rust 提交前检查清单",
+    "description": "打开任意包含 Cargo.toml 的工作区时，AI 规范会自动注入所有智能体上下文。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "rustfmt --check", "value": "检查所有改动文件格式一致" },
+      { "key": "cargo clippy", "value": "使用 --tests -- -D clippy::all 确保 0 告警" },
+      { "key": "cargo test", "value": "运行全量或目标模块单元测试" },
+      { "key": "无 unwrap()", "value": "生产路径优先使用 ? / Context / 安全回退" }
+    ]
   }
 ]

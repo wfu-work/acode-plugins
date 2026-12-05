@@ -1,6 +1,6 @@
 {
-  "label": "Python LSP",
-  "tooltip": "Python 语言支持（Pyright / Basedpyright）：点击查看安装与速查表。",
+  "label": "Python",
+  "tooltip": "Python 完整开发套件已启用：含 Pyright/Basedpyright LSP、9 个 Python 片段与 Ruff/Pytest AI 规范。",
   "icon": "terminal",
   "tone": "accent"
 }

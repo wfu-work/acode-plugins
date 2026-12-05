@@ -1,15 +1,19 @@
 {
   "api_version": 2,
   "id": "acode.rust",
-  "name": "Rust 语言支持",
-  "version": "1.0.0",
-  "summary": "使用本机 rust-analyzer，为 Cargo 工作区与包提供定义跳转、悬停类型签名与文档提示。",
+  "name": "Rust 完整开发套件",
+  "version": "2.0.0",
+  "summary": "Rust 一站式官方插件：集成 rust-analyzer 定义跳转与悬停文档、8 个常用代码片段、Cargo.toml 自动触发的 AI 工程规范与速查表。",
   "author": "acode",
   "license": "MIT",
   "icon": "assets/icon.svg",
   "readme": "README.md",
   "min_acode_version": "1.0.0",
+  "categories": ["Languages", "Snippets", "AI"],
+  "language_server": "rust",
+  "snippets": "snippets.json",
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
   "views": "views.json",
-  "status_bar": "status.json",
-  "language_server": "rust"
+  "status_bar": "status.json"
 }

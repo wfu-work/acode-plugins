@@ -1,15 +1,19 @@
 {
   "api_version": 2,
   "id": "acode.python",
-  "name": "Python 语言支持",
-  "version": "1.0.0",
-  "summary": "使用本机 Pyright 或 Basedpyright，为 Python 项目提供定义跳转、.pyi 类型存根定位与悬停类型提示。",
+  "name": "Python 完整开发套件",
+  "version": "2.0.0",
+  "summary": "Python 一站式官方插件：集成 Pyright/Basedpyright 跳转悬停、9 个 Python 3.11+ 片段、类型注解与 Ruff/Pytest AI 规范及速查表。",
   "author": "acode",
   "license": "MIT",
   "icon": "assets/icon.svg",
   "readme": "README.md",
   "min_acode_version": "1.0.0",
+  "categories": ["Languages", "Snippets", "AI"],
+  "language_server": "python",
+  "snippets": "snippets.json",
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
   "views": "views.json",
-  "status_bar": "status.json",
-  "language_server": "python"
+  "status_bar": "status.json"
 }

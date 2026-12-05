@@ -1,0 +1,14 @@
+[
+  {
+    "id": "markdown-cheatsheet",
+    "title": "Markdown & Mermaid 片段速查",
+    "description": "内置文档片段前缀与高频 GitHub Flavored Markdown 语法。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "mflow / mseq / mstate / mer", "value": "一键展开 Mermaid 流程图、时序图、状态机与 ER 图" },
+      { "key": "anote / awarn", "value": "插入 GitHub [!NOTE] 与 [!WARNING] 强调提示框" },
+      { "key": "tbl / details / fm / todo", "value": "插入对比表格、折叠详情区、Frontmatter 与里程碑清单" },
+      { "key": "RFC / ADR / README 模板", "value": "在插件详情页一键安全创建技术方案、架构决策或项目 README" }
+    ]
+  }
+]

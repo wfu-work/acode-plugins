@@ -1,0 +1,27 @@
+[
+  {
+    "id": "git-rescue-cheatsheet",
+    "title": "Git 高频操作与急救速查",
+    "description": "日常分支整理、跨分支摘取、回滚与多目录并行开发的实用命令。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "git commit --amend --no-edit", "value": "将新暂存的遗漏改动合并进最近一次提交（不改标题）" },
+      { "key": "git reset --soft HEAD~1", "value": "撤销最近一次提交，但保留所有改动在暂存区" },
+      { "key": "git restore --staged <file>", "value": "将文件移出暂存区，保留工作区修改" },
+      { "key": "git stash push -u -m \"wip\"", "value": "连同未跟踪新文件一起暂存，带清晰备注" },
+      { "key": "git cherry-pick <sha>", "value": "只将某一个指定提交精准摘取到当前分支" },
+      { "key": "git rebase -i HEAD~3", "value": "交互式合并（squash）、重排或修改最近 3 次提交" },
+      { "key": "git worktree add ../wt-fix fix/bug", "value": "新建独立工作目录并行修复紧急 Bug，不打断当前分支" },
+      { "key": "git reflog", "value": "查看 HEAD 完整历史指针，找回误 reset 或误删分支的提交" },
+      { "key": "git bisect start / bad / good", "value": "二分定位引入 Bug 的精确提交记录" },
+      { "key": "git log --oneline --graph --decorate -20", "value": "以紧凑树形图浏览最近 20 条分支提交历史" }
+    ]
+  },
+  {
+    "id": "conventional-commits-ref",
+    "title": "Conventional Commits 速查指南",
+    "description": "标准提交类型与破坏性变更写法参考。",
+    "kind": "markdown",
+    "content": "## 标准格式\n\n```text\n<type>(<optional scope>): <concise summary>\n\n[optional body: explain WHY]\n\n[optional footer: BREAKING CHANGE / Closes #123]\n```\n\n## 常用 Type 约定\n\n- `feat`: 新增面向用户的功能\n- `fix`: 修复缺陷或线上故障\n- `refactor`: 重构内部结构（不改变外部行为）\n- `perf`: 性能优化\n- `docs`: 文档、README 或注释更新\n- `test`: 补充或修正自动化测试\n- `build` / `ci`: 构建脚本、依赖或流水线调整\n- `chore`: 杂项维护（非源码与测试变更）\n\n## 破坏性变更\n\n在类型后添加 `!`（如 `feat(api)!: remove v1 auth endpoint`），并在正文底部附 `BREAKING CHANGE:` 迁移说明。\n"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "api_version": 2,
+  "id": "acode.security-review-pack",
+  "name": "安全审计 & Code Review AI 套件",
+  "version": "1.0.0",
+  "summary": "跨语言 AI 安全护栏与审查规范套件：自动向所有智能体注入 OWASP Top 10、密钥防泄漏与分级 Code Review 准则，附安全自查清单与状态栏守护徽章。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["AI"],
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
+  "views": "views.json",
+  "status_bar": "status.json"
+}

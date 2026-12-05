@@ -1,0 +1,72 @@
+[
+  {
+    "language": "markdown",
+    "prefix": "mflow",
+    "name": "Mermaid 流程图 (Flowchart)",
+    "description": "插入横向 Mermaid 流程图代码块骨架。",
+    "body": "```mermaid\nflowchart LR\n    A[\"${1:Client}\"] --> B[\"${2:Gateway}\"]\n    B --> C{\"${3:Authorized?}\"}\n    C -->|Yes| D[\"${4:Service}\"]\n    C -->|No| E[\"401 Error\"]\n```\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "mseq",
+    "name": "Mermaid 时序图 (Sequence)",
+    "description": "插入包含请求、处理与响应的 Mermaid 时序图。",
+    "body": "```mermaid\nsequenceDiagram\n    participant U as ${1:User}\n    participant A as ${2:API}\n    participant D as ${3:DB}\n    U->>A: ${4:Request}\n    A->>D: Query\n    D-->>A: Result\n    A-->>U: 200 OK\n```\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "mstate",
+    "name": "Mermaid 状态机 (State)",
+    "description": "插入 Mermaid stateDiagram-v2 状态流转图。",
+    "body": "```mermaid\nstateDiagram-v2\n    [*] --> ${1:Draft}\n    ${1:Draft} --> ${2:InReview}: submit\n    ${2:InReview} --> ${3:Approved}: approve\n    ${2:InReview} --> ${1:Draft}: request changes\n    ${3:Approved} --> [*]\n```\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "mer",
+    "name": "Mermaid 实体关系图 (ER)",
+    "description": "插入数据表关系建模 Mermaid erDiagram 代码块。",
+    "body": "```mermaid\nerDiagram\n    ${1:USER} ||--o{ ${2:ORDER} : places\n    ${1:USER} {\n        uuid id PK\n        string email UK\n    }\n    ${2:ORDER} {\n        uuid id PK\n        uuid user_id FK\n        string status\n    }\n```\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "anote",
+    "name": "GitHub Alert 提示框 (NOTE)",
+    "description": "插入 GitHub Flavored Markdown 蓝色 [!NOTE] 提示块。",
+    "body": "> [!NOTE]\n> ${1:补充背景信息或关键设计说明。}\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "awarn",
+    "name": "GitHub Alert 风险框 (WARNING)",
+    "description": "插入 GitHub Flavored Markdown 黄色 [!WARNING] 警示块。",
+    "body": "> [!WARNING]\n> ${1:列出潜在兼容性影响或不可逆操作注意事项。}\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "tbl",
+    "name": "方案对比表格 (3 列)",
+    "description": "插入 3 列结构化方案对比 Markdown 表格。",
+    "body": "| ${1:方案} | ${2:优势} | ${3:取舍与成本} |\n| --- | --- | --- |\n| 方案 A | $0 |  |\n| 方案 B |  |  |\n"
+  },
+  {
+    "language": "markdown",
+    "prefix": "details",
+    "name": "可折叠详情块 (<details>)",
+    "description": "插入支持展开/收起的 HTML details 折叠区，适合放长日志或配置示例。",
+    "body": "<details>\n<summary>${1:点击展开详细内容}</summary>\n\n$0\n\n</details>\n"
+  },
+  {
+    "language": "markdown",
+    "prefix": "fm",
+    "name": "YAML Frontmatter 文档头",
+    "description": "为文档、博客或知识库页面添加标准 YAML 元数据头。",
+    "body": "---\ntitle: \"${1:Document Title}\"\nstatus: ${2:draft}\nupdated: ${3:2026-01-01}\ntags: [${4:architecture}]\n---\n\n$0"
+  },
+  {
+    "language": "markdown",
+    "prefix": "todo",
+    "name": "阶段任务清单 (Checklist)",
+    "description": "插入带分组标题的 Markdown 复选框里程碑清单。",
+    "body": "### ${1:实施清单}\n\n- [ ] ${2:设计评审与接口定稿}\n- [ ] ${3:核心实现与单元测试}\n- [ ] ${4:灰度验证与文档更新}\n$0"
+  }
+]

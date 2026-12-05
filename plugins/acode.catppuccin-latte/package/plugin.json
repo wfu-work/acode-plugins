@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "acode.catppuccin-latte",
+  "name": "Catppuccin Latte",
+  "version": "1.0.0",
+  "summary": "经典柔和暖浅色主题（Latte），采用低眩光奶油灰底色与丁香紫强调色，与 Catppuccin Mocha 组成日夜配对，提供完整语法与状态配色。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Themes"],
+  "color_theme": "colors.json"
+}

@@ -1,0 +1,17 @@
+{
+  "api_version": 2,
+  "id": "acode.git-workflow-pack",
+  "name": "Git 工作流 & PR 规范套件",
+  "version": "1.0.0",
+  "summary": "跨语言通用的 Git 协作与发布套件：一键生成 PR/Changelog/.gitattributes 模板，注入 Conventional Commits 智能体规范，内置高频 Git 急救速查。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Templates", "AI"],
+  "file_templates": "file_templates.json",
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
+  "views": "views.json"
+}

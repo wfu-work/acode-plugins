@@ -9,15 +9,21 @@
 | `acode.midnight` | `1.1.1` | `color_theme` | Midnight Slate：深蓝灰界面、完整语法高亮与状态色。 |
 | `acode.tokyo-night` | `1.0.0` | `color_theme` | Tokyo Night：深邃蓝紫夜色界面与高辨识度语法高亮。 |
 | `acode.catppuccin-mocha` | `1.0.0` | `color_theme` | Catppuccin Mocha：柔和粉彩深色主题与低疲劳暖灰底色。 |
+| `acode.catppuccin-latte` | `1.0.0` | `color_theme` | Catppuccin Latte：柔和低眩光暖浅色主题，与 Mocha 组成日夜配对。 |
+| `acode.one-dark-pro` | `1.0.0` | `color_theme` | One Dark Pro：经典炭灰深色画布 `#282C34` 与高辨识度语法配色。 |
 | `acode.github-light` | `1.0.0` | `color_theme` | GitHub Light：清爽纯白浅色主题与经典高可读语法配色。 |
 | `acode.file-icons` | `1.1.1` | `icon_theme` | Tinted File Icons：全工作台 SVG 彩色文件与目录图标（含深浅色变体）。 |
 | `acode.minimal-line-icons` | `1.0.0` | `icon_theme` | Minimal Line Icons：Mgso / SF Symbols 极简线性单色文件与目录图标（39 类轮廓，深浅色自适应）。 |
 | `acode.rust-snippets` | `1.1.1` | `snippets`, `views` | Rust 常用片段：8 个带 `$1`/`$0` 占位与自动缩进的代码模板 + 速查表。 |
 | `acode.ts-react-pack` | `1.0.0` | `snippets`, `agent_rules`, `configuration`, `views`, `status_bar` | TypeScript / React 开发套件：10 个 TS/TSX 片段 + AI 严格类型规范 + 速查表。 |
 | `acode.python-pack` | `1.0.0` | `snippets`, `agent_rules`, `configuration`, `views`, `status_bar` | Python 工程与 Agent 套件：9 个 Python 3.11+ 片段 + Ruff/Pytest 规范 + 速查表。 |
+| `acode.go-pack` | `1.0.0` | `snippets`, `agent_rules`, `configuration`, `views`, `status_bar` | Go 工程与 Agent 套件：10 个 Go 1.22+ 片段 + `go.mod` 并发/错误规范 + 速查表。 |
+| `acode.markdown-pack` | `1.0.0` | `snippets`, `file_templates`, `views` | Markdown & 架构文档套件：10 个 Mermaid/Alert/表格片段 + RFC/ADR/README 模板。 |
 | `acode.gitignore` | `1.1.1` | `gitignore_templates` | Git 忽略模板：离线选择 Go/Node/Python/Java/Maven/Rust/macOS 模板预览追加。 |
+| `acode.git-workflow-pack` | `1.0.0` | `file_templates`, `agent_rules`, `configuration`, `views` | Git 工作流 & PR 规范套件：PR/Changelog/.gitattributes 模板 + Conventional Commits 规范 + 急救速查。 |
 | `acode.project-templates` | `1.0.1` | `file_templates`, `configuration`, `views` | 项目常用文件模板：一键安全生成 `.editorconfig`、`Dockerfile`、`.dockerignore`、`LICENSE`。 |
 | `acode.ai-agent-templates` | `1.0.0` | `file_templates`, `configuration`, `views` | AI 智能体指令模板：一键生成 `CLAUDE.md`、`AGENTS.md`、`GEMINI.md`、`QWEN.md`、`copilot-instructions.md`。 |
+| `acode.security-review-pack` | `1.0.0` | `agent_rules`, `configuration`, `views`, `status_bar` | 安全审计 & Code Review AI 套件：OWASP Top 10/密钥防泄漏/分级审查规则 + 自查清单。 |
 | `acode.devops-pack` | `1.0.0` | `snippets`, `file_templates`, `configuration`, `views` | Docker & CI/CD 工程套件：多阶段 Dockerfile、Compose 与 GitHub Actions 模板及片段。 |
 | `acode.rust-agent-guide` | `1.0.1` | `agent_rules`, `configuration`, `views`, `status_bar` | Rust Agent 工程规范：在 `Cargo.toml` 工作区自动注入 AI 规范 + 状态栏徽章。 |
 | `acode.go` | `1.1.1` | `language_server`, `views`, `status_bar` | Go 语言支持：本机 `gopls` 跳转、悬停、引用、实现、格式化与整理导入 + 命令速查。 |

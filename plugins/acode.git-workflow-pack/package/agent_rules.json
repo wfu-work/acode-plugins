@@ -1,0 +1,16 @@
+[
+  {
+    "id": "git-conventional-commits",
+    "name": "Conventional Commits 提交规范",
+    "description": "要求所有 AI 智能体生成清晰的 Conventional Commits 提交信息与变更摘要。",
+    "when_files": [],
+    "body": "When drafting Git commit messages or PR titles, follow Conventional Commits (`type(scope): summary`, e.g. `feat:`, `fix:`, `refactor:`, `docs:`, `test:`, `chore:`). Keep the subject line concise, explain WHY in the body when non-obvious, and never bundle unrelated formatting churn into a behavioral commit."
+  },
+  {
+    "id": "git-safe-history-hygiene",
+    "name": "Git 变更隔离与历史安全守则",
+    "description": "防止 AI 执行危险强制推送、硬重置或误提交敏感文件与临时调试代码。",
+    "when_files": [],
+    "body": "Before committing or proposing a Git operation, inspect `git status` and `git diff --stat` to ensure no secrets (`.env`, keys), temporary files, or stray debug logs are staged. Never run destructive history rewrites (`git push --force`, `git reset --hard`) unless explicitly requested by the user."
+  }
+]

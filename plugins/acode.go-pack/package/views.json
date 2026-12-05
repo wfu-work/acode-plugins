@@ -1,0 +1,16 @@
+[
+  {
+    "id": "go-cheatsheet",
+    "title": "Go 工程命令与片段速查",
+    "description": "日常构建、竞态检测、性能剖析与内置代码片段前缀。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "go test -race -count=1 ./...", "value": "禁用测试缓存并启用数据竞态检测运行全量测试" },
+      { "key": "go vet ./... && golangci-lint run", "value": "运行标准静态分析与社区全套 Lint 规则" },
+      { "key": "go test -bench=. -benchmem ./...", "value": "运行性能基准测试并输出堆内存分配次数" },
+      { "key": "go mod tidy && go mod verify", "value": "整理依赖声明并校验本地模块哈希完整性" },
+      { "key": "errw / tdt / ctxto / egrp", "value": "错误包装、表驱动测试、超时上下文与 errgroup 并发片段" },
+      { "key": "httph / mw / sjson / graceful", "value": "HTTP JSON 处理器、中间件、结构体与优雅退出片段" }
+    ]
+  }
+]

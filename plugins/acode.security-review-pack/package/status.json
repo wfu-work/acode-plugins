@@ -1,0 +1,6 @@
+{
+  "label": "Sec Audit",
+  "tooltip": "安全审计 & Code Review AI 套件已启用：点击查看 Top 10 安全清单与审查分级标准。",
+  "icon": "eye",
+  "tone": "warn"
+}

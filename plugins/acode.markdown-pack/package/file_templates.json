@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rfc-design-doc",
+    "name": "RFC 技术方案设计文档",
+    "description": "生成完整的工程设计 RFC 模板（含目标、非目标、架构图占位、备选权衡与回滚策略）。",
+    "default_filename": "RFC-0001-design.md",
+    "mode": "create_only",
+    "body": "# RFC-0001: <方案标题>\n\n- **状态**：Draft\n- **负责人**：@author\n- **创建日期**：YYYY-MM-DD\n\n## 1. 背景与动机\n\n说明当前痛点、业务或技术驱动力，以及为什么现在需要解决。\n\n## 2. 目标与非目标\n\n### 目标 (Goals)\n- \n\n### 非目标 (Non-Goals)\n- \n\n## 3. 总体架构设计\n\n```mermaid\nflowchart LR\n    A[Input] --> B[Core Engine]\n    B --> C[Storage]\n```\n\n## 4. 接口与数据模型\n\n说明核心 API、Schema 演进与兼容性边界。\n\n## 5. 备选方案与权衡\n\n| 方案 | 优点 | 缺点与风险 |\n| --- | --- | --- |\n| 方案 A（推荐） |  |  |\n| 方案 B |  |  |\n\n## 6. 安全、测试与回滚计划\n\n- **安全边界**：\n- **验证计划**：\n- **灰度与回滚**：\n"
+  },
+  {
+    "id": "adr-architecture-decision",
+    "name": "ADR 架构决策记录",
+    "description": "生成轻量级 Architecture Decision Record，沉淀关键技术选型上下文与长期影响。",
+    "default_filename": "ADR-0001-decision.md",
+    "mode": "create_only",
+    "body": "# ADR-0001: <架构决策标题>\n\n- **状态**：Proposed | Accepted | Superseded\n- **日期**：YYYY-MM-DD\n\n## 背景 (Context)\n\n描述做出本次决策时面临的技术约束、业务诉求与已知条件。\n\n## 决策 (Decision)\n\n清晰陈述最终选定的方案及执行原则。\n\n## 备选方案 (Alternatives Considered)\n\n1. **选项 A**：被放弃的原因\n2. **选项 B**：被放弃的原因\n\n## 影响与后果 (Consequences)\n\n- **正向收益**：\n- **引入成本与风险**：\n"
+  },
+  {
+    "id": "project-readme-starter",
+    "name": "README.md 工程项目首页模板",
+    "description": "生成结构清晰的开源/内部工程 README 骨架（特性、快速开始、架构与开发命令）。",
+    "default_filename": "README.md",
+    "mode": "create_only",
+    "body": "# Project Name\n\n一句话介绍项目定位与核心价值。\n\n## 核心特性\n\n- 特性一\n- 特性二\n- 特性三\n\n## 快速开始\n\n```sh\n# 安装依赖与本地启动\n```\n\n## 目录结构\n\n```text\n.\n├── src/      # 核心源码\n├── tests/    # 自动化测试\n└── docs/     # 设计文档\n```\n\n## 常用开发命令\n\n| 命令 | 说明 |\n| --- | --- |\n| `test` | 运行单元测试 |\n| `lint` | 执行静态检查 |\n\n## License\n\nMIT\n"
+  }
+]

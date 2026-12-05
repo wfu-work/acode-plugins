@@ -38,6 +38,28 @@
       "readme": "# Angular 语言支持\n\n为包含 `angular.json` 的本地 Angular 项目提供外部 `.html` 模板到对应 `.ts` 组件类方法与属性的定义跳转能力。\n\n## 核心能力\n- **模板到组件定义跳转**：在 `.component.html` 中按 `F12` 或 `Cmd/Ctrl + 点击` 绑定表达式、事件回调与属性，直达 `.component.ts` 定义位置。\n- **状态栏快速入口**：启用后在工作台状态栏展示 Angular 徽章，点击随时回到详情页查看环境配置与速查表。\n- **隔离运行安全模型**：语言服务仅从 acode 专用隔离工具目录加载，绝不自动执行 `npm`，也不会运行工作区 `node_modules` 中的未知脚本。\n\n## 快速启用步骤\n1. 点击上方 **安装** 完成插件安装。\n2. 在插件详情页（或本地卡片）点击 **启用 Angular 跳转**，查看显示的专用工具目录路径。\n3. 使用 `npm --prefix <专用目录> install @angular/language-server typescript` 安装语言服务。\n4. 打开包含 `angular.json` 的本地项目即可体验模板跳转。"
     },
     {
+      "id": "acode.catppuccin-latte",
+      "name": "Catppuccin Latte",
+      "summary": "经典柔和暖浅色主题（Latte），采用低眩光奶油灰底色与丁香紫强调色，与 Catppuccin Mocha 组成日夜配对，提供完整语法与状态配色。",
+      "version": "1.0.0",
+      "sha256": "3225c0c514ed89db1c2e65796de68ca8bad2ada77f50505613685747738f06e1",
+      "capabilities": [
+        "color_theme"
+      ],
+      "size_bytes": 4213,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "swatches": [
+        "#eff1f5",
+        "#e6e9ef",
+        "#8839ef",
+        "#4c4f69"
+      ],
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#EFF1F5\"/>\n      <stop offset=\"100%\" stop-color=\"#DCE0E8\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#8839EF\" stroke-opacity=\"0.55\" stroke-width=\"1.5\"/>\n  <rect x=\"8\" y=\"11\" width=\"48\" height=\"42\" rx=\"7\" fill=\"#EFF1F5\" stroke=\"#BCC0CC\" stroke-width=\"1.4\"/>\n  <path d=\"M8 18C8 14.1 11.1 11 15 11H49C52.9 11 56 14.1 56 18V21H8V18Z\" fill=\"#E6E9EF\"/>\n  <circle cx=\"14\" cy=\"16\" r=\"2\" fill=\"#D20F39\"/>\n  <circle cx=\"20.5\" cy=\"16\" r=\"2\" fill=\"#DF8E1D\"/>\n  <circle cx=\"27\" cy=\"16\" r=\"2\" fill=\"#40A02B\"/>\n  <rect x=\"10\" y=\"23\" width=\"11\" height=\"28\" rx=\"3\" fill=\"#E6E9EF\"/>\n  <rect x=\"25\" y=\"26\" width=\"18\" height=\"3.5\" rx=\"1.75\" fill=\"#8839EF\"/>\n  <rect x=\"25\" y=\"33\" width=\"23\" height=\"3.5\" rx=\"1.75\" fill=\"#1E66F5\"/>\n  <rect x=\"25\" y=\"40\" width=\"15\" height=\"3.5\" rx=\"1.75\" fill=\"#FE640B\"/>\n  <circle cx=\"48\" cy=\"41.5\" r=\"3\" fill=\"#EA76CB\"/>\n</svg>",
+      "readme": "# Catppuccin Latte\n\n广受欢迎的 **Catppuccin Latte** 柔和浅色配色主题，专为白天长时间编码调校，与 `Catppuccin Mocha` 组成完整日夜配对。\n\n## 配色特点\n- **护眼低眩光底色**：编辑器采用柔和奶油浅灰 `#EFF1F5`，侧边栏与标题栏采用 `#E6E9EF`，相比纯白主题显著降低强光疲劳。\n- **清晰粉彩语法层次**：丁香紫关键字 `#8839EF`、钴蓝函数 `#1E66F5`、草绿字符串 `#40A02B`、暖橙常量 `#FE640B`，兼顾美感与高对比可读性。\n- **无缝搭配图标主题**：与 `Minimal Line Icons`（浅色石墨灰线框）或 `Tinted File Icons` 均可自然融合。\n\n## 启用方法\n点击上方 **安装** 后，点击 **应用主题** 即可即时生效，也可在 **设置 → 外观** 中随时切换。"
+    },
+    {
       "id": "acode.catppuccin-mocha",
       "name": "Catppuccin Mocha",
       "summary": "经典柔和粉彩深色主题（Mocha），搭配丁香紫强调色与低疲劳暖灰底色，提供完整语法与状态配色。",
@@ -93,6 +115,25 @@
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#1A2639\"/>\n      <stop offset=\"100%\" stop-color=\"#101826\"/>\n    </linearGradient>\n    <linearGradient id=\"folder\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#F6C96E\"/>\n      <stop offset=\"100%\" stop-color=\"#D9983A\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#6384B0\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <rect x=\"17\" y=\"12\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#4DA3FF\"/>\n  <rect x=\"28\" y=\"10\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#42B883\"/>\n  <rect x=\"35\" y=\"15\" width=\"14\" height=\"20\" rx=\"3\" fill=\"#FF7849\"/>\n  <path d=\"M11 26C11 23.8 12.8 22 15 22H26.5L30.5 26H49C51.2 26 53 27.8 53 30V47C53 49.2 51.2 51 49 51H15C12.8 51 11 49.2 11 47V26Z\" fill=\"url(#folder)\"/>\n  <path d=\"M11 30H53\" stroke=\"#FFF2C6\" stroke-opacity=\"0.4\" stroke-width=\"1.4\"/>\n  <rect x=\"18\" y=\"36\" width=\"18\" height=\"3\" rx=\"1.5\" fill=\"#182130\" fill-opacity=\"0.55\"/>\n  <rect x=\"18\" y=\"42\" width=\"12\" height=\"3\" rx=\"1.5\" fill=\"#182130\" fill-opacity=\"0.4\"/>\n</svg>",
       "readme": "# Tinted File Icons\n\n全工作台矢量（SVG）彩色文件与目录图标主题，在高 DPI 与任意界面缩放比例下保持锐利清晰，同时内置深色与浅色主题自适应变体。\n\n## 生效范围\n- **资源管理器**：彩色区分文件类型与目录展开/折叠状态。\n- **编辑器标签栏**：标签页前置对应语言矢量图标，一眼区分多个打开文件。\n- **Quick Open 快速打开**：检索文件时实时显示文件类型图标。\n- **全局搜索结果**：按文件分组展示对应语言图标。\n\n## 覆盖语言与格式\n内置 Rust、Go、Java、TypeScript、JavaScript、Vue、Python、Markdown、JSON、配置文件（TOML/YAML/XML 等）以及深浅色自适应通用文件/目录图标。\n\n## 启用方法\n点击上方 **安装** 后，点击 **应用文件图标** 即可全工作台即时生效，无需重启；随时可点 **恢复默认图标** 或 **禁用** 回退。"
+    },
+    {
+      "id": "acode.git-workflow-pack",
+      "name": "Git 工作流 & PR 规范套件",
+      "summary": "跨语言通用的 Git 协作与发布套件：一键生成 PR/Changelog/.gitattributes 模板，注入 Conventional Commits 智能体规范，内置高频 Git 急救速查。",
+      "version": "1.0.0",
+      "sha256": "6db7e29f85bee2d2ae30cb9160a9ede22b1aa71301b2c2704035d0fec8b17acf",
+      "capabilities": [
+        "file_templates",
+        "agent_rules",
+        "configuration",
+        "views"
+      ],
+      "size_bytes": 9462,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#F97316\"/>\n      <stop offset=\"100%\" stop-color=\"#C2410C\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <g fill=\"none\" stroke=\"#FFF7ED\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <circle cx=\"22\" cy=\"18\" r=\"5\" fill=\"#FFF7ED\" fill-opacity=\"0.22\"/>\n    <circle cx=\"22\" cy=\"46\" r=\"5\" fill=\"#FFF7ED\" fill-opacity=\"0.22\"/>\n    <circle cx=\"43\" cy=\"24\" r=\"5\" fill=\"#FFF7ED\" fill-opacity=\"0.22\"/>\n    <path d=\"M22 23V41\"/>\n    <path d=\"M43 29C43 36.5 38 39 30.5 39C25.5 39 22 40.2 22 41\"/>\n  </g>\n</svg>",
+      "readme": "# Git 工作流 & PR 规范套件\n\n跨语言通用的 Git 工程协作插件，将提交规范、常用协作模板与高频急救命令直接集成到 acode 工作台中。\n\n## 核心能力\n- **4 个即用工程模板**：\n  - `PULL_REQUEST_TEMPLATE.md`（结构化 PR 描述与自查清单）\n  - `CHANGELOG.md`（Keep a Changelog + SemVer 初始日志）\n  - `.gitattributes`（跨平台统一 LF 与二进制保护规则，安全追加模式）\n  - `BUG_REPORT.md`（标准化缺陷复现报告模板）\n- **全局 AI 提交与安全规范**：启用后自动约束所有 AI 智能体采用 Conventional Commits、提交前核查敏感文件与 `diff --stat`，并禁止未经确认的破坏性历史重写。\n- **双速查视图**：内置「Git 高频操作与急救速查（`reflog` / `worktree` / `bisect` / `rebase -i`）」与「Conventional Commits 速查指南」。\n\n## 启用方法\n安装后在插件详情页即可一键生成任意模板文件，或随时打开速查表；AI 规范在启用状态下对所有 Git 仓库自动生效。"
     },
     {
       "id": "acode.github-light",
@@ -151,6 +192,26 @@
       "readme": "# Go 语言支持\n\n基于本机已安装的 Go 工具链与 `gopls`，为 Go 项目提供原生代码导航、类型悬停、代码格式化与导入整理能力。\n\n## 核心能力\n- **定义与实现跳转**：支持 `F12` 跳转到函数/类型/接口定义，以及查找接口实现与全部引用。\n- **签名与 GoDoc 悬停**：鼠标悬停在符号上即时预览函数签名、类型定义与 GoDoc 注释。\n- **格式化与整理导入**：按需执行标准 `gofmt` 格式化与自动补全/清理 `import`。\n- **内置命令速查表**：安装后在详情页直接展示常用快捷键与 `gopls` 诊断排查指引。\n\n## 快速启用步骤\n1. 确保本机已安装 Go 并安装 `gopls`：\n   ```sh\n   go install golang.org/x/tools/gopls@latest\n   ```\n2. 点击上方 **安装**，随后点击 **启用 Go 语言支持**。\n3. 打开包含 `go.mod` 或 `go.work` 的本地 Go 项目即可生效。"
     },
     {
+      "id": "acode.go-pack",
+      "name": "Go 工程与 Agent 套件",
+      "summary": "提供 10 个高频 Go 1.22+ 工程片段（表驱动单测、errgroup、HTTP 中间件、优雅退出），并在 go.mod 工作区自动注入地道 Go 与并发安全 AI 规范。",
+      "version": "1.0.0",
+      "sha256": "c9eff4150bbbeb4277da09fcefdcb85fcc06e512bdc174bf70f88436a3e07831",
+      "capabilities": [
+        "snippets",
+        "agent_rules",
+        "configuration",
+        "views",
+        "status_bar"
+      ],
+      "size_bytes": 10228,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0891B2\"/>\n      <stop offset=\"100%\" stop-color=\"#0F4C75\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <g fill=\"none\" stroke=\"#E0F7FA\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M10 26.5H16\" stroke-opacity=\"0.65\"/>\n    <path d=\"M8.5 32.5H14.5\" stroke-opacity=\"0.65\"/>\n    <path d=\"M11 38.5H16\" stroke-opacity=\"0.45\"/>\n    <path d=\"M35.5 24.8C34.2 22.8 31.8 21.5 29 21.5C24.2 21.5 20.8 25.4 20.8 32C20.8 38.6 24.2 42.5 29.2 42.5C33.8 42.5 36.8 39.4 36.8 34H30\"/>\n    <ellipse cx=\"47.2\" cy=\"32\" rx=\"7.6\" ry=\"10.2\" fill=\"#E0F7FA\" fill-opacity=\"0.14\"/>\n  </g>\n</svg>",
+      "readme": "# Go 工程与 Agent 套件\n\n为 Go 1.22+ 项目打造的开箱即用工程套件，与 `acode.go`（`gopls` 语言支持）无缝互补：涵盖日常高频代码片段、`go.mod` 自动触发的 AI 智能体工程规范以及命令行速查表。\n\n## 核心能力\n- **10 个地道 Go 代码片段**：\n  - `errw`（错误上下文 `%w` 包装）、`tdt`（表驱动单元测试）、`bench`（带分配统计的基准测试）\n  - `httph`（HTTP JSON 处理器）、`mw`（耗时日志中间件）、`sjson`（JSON 结构体）、`iface`（小接口）\n  - `ctxto`（超时 Context）、`egrp`（有界并发 `errgroup`）、`graceful`（信号优雅退出）\n- **AI 智能体自动规范**：检测到工作区存在 `go.mod` 时，自动向 Claude / Codex / Gemini / Qwen / Copilot 注入错误处理、并发安全与 `go test -race` 验收准则。\n- **工程配置与速查视图**：在插件页内可配置目标 Go 版本、静态分析工具，并随时查阅 `go test -race`、`benchmem`、`go mod tidy` 等常用命令。\n\n## 启用方法\n点击上方 **安装** 即刻生效；在任意 `.go` 文件中使用快捷键或命令面板即可展开代码片段，打开包含 `go.mod` 的项目即自动启用 AI 规范。"
+    },
+    {
       "id": "acode.java",
       "name": "Java 语言支持",
       "summary": "使用本机 JDK 21+ 跳转到 Java 类、方法和构造器并区分重载；可选启用 Maven 项目增强模式（JDT LS）。",
@@ -167,6 +228,24 @@
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#311B13\"/>\n      <stop offset=\"100%\" stop-color=\"#191112\"/>\n    </linearGradient>\n    <linearGradient id=\"steam\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\">\n      <stop offset=\"0%\" stop-color=\"#E76F51\"/>\n      <stop offset=\"100%\" stop-color=\"#FFB74D\"/>\n    </linearGradient>\n    <linearGradient id=\"cup\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#7BB7DE\"/>\n      <stop offset=\"100%\" stop-color=\"#4A7EA0\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#F4A261\" stroke-opacity=\"0.55\" stroke-width=\"1.5\"/>\n  <path d=\"M27 25C24 21 31 18.5 28 13.5\" fill=\"none\" stroke=\"url(#steam)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <path d=\"M35 24C32.5 20.5 38.5 17.5 36 12\" fill=\"none\" stroke=\"url(#steam)\" stroke-width=\"2.8\" stroke-linecap=\"round\"/>\n  <path d=\"M17 29H43V38C43 43.2 38.8 47 33.5 47H26.5C21.2 47 17 43.2 17 38V29Z\" fill=\"url(#cup)\"/>\n  <path d=\"M43 31.5H46.5C49.3 31.5 51.2 33.4 51.2 36C51.2 38.6 49.3 40.5 46.5 40.5H42.6\" fill=\"none\" stroke=\"#7BB7DE\" stroke-width=\"3.2\" stroke-linecap=\"round\"/>\n  <ellipse cx=\"31\" cy=\"50.5\" rx=\"17\" ry=\"3.2\" fill=\"#E76F51\" fill-opacity=\"0.88\"/>\n  <path d=\"M21 33H39\" stroke=\"#D8F0FF\" stroke-opacity=\"0.55\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n</svg>",
       "readme": "# Java 语言支持\n\n为本地 Java 项目提供双模式代码导航，兼顾零配置启动速度与 Maven 多模块精准解析。\n\n## 双模式能力\n- **轻量模式（推荐日常使用）**：仅依赖本机 JDK 21+，离线解析当前工作区源码，支持类、接口、方法与构造器重载跳转，无需索引等待。\n- **Maven 增强模式（按需开启）**：手动解压 Eclipse JDT LS 至插件详情页提示的隔离目录后，可在受信任的 Maven（`pom.xml`）工作区中开启跨模块与第三方依赖跳转及 Javadoc 悬停。\n\n## 环境要求与启用\n1. 本机安装 **JDK 21 或更新版本**，并配置 `JAVA_HOME` 或将 `bin` 目录加入 `PATH`。\n2. 点击上方 **安装**，再点击 **启用 Java 跳转**。\n3. 如需 Maven 跨模块导航，打开含 `pom.xml` 的受信任工作区后在详情页切换「为当前工作区启用 Java 项目模式」（该开关默认不持久化，保障未知项目安全）。"
+    },
+    {
+      "id": "acode.markdown-pack",
+      "name": "Markdown & 架构文档套件",
+      "summary": "面向技术文档与架构设计的写作套件：内置 10 个 Mermaid 图表/Alert/表格片段、RFC/ADR/README 文件模板与语法速查表。",
+      "version": "1.0.0",
+      "sha256": "03e26fc056997dd1d884ac759f1f1202c09e964a47154571bb657a6800801d56",
+      "capabilities": [
+        "snippets",
+        "file_templates",
+        "views"
+      ],
+      "size_bytes": 9754,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#6366F1\"/>\n      <stop offset=\"100%\" stop-color=\"#3730A3\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <rect x=\"10\" y=\"16\" width=\"44\" height=\"32\" rx=\"6\" fill=\"#EEF2FF\" fill-opacity=\"0.12\" stroke=\"#C7D2FE\" stroke-width=\"2.2\"/>\n  <g fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M18 40V24L25 32.5L32 24V40\"/>\n    <path d=\"M43 24V39M38.5 34.5L43 39.5L47.5 34.5\"/>\n  </g>\n</svg>",
+      "readme": "# Markdown & 架构文档套件\n\n面向工程文档、技术方案（RFC）、架构决策记录（ADR）与项目 README 的纯声明式写作套件。\n\n## 核心能力\n- **10 个高效 Markdown 片段**（在 `.md` / `.mdx` 文件中输入前缀展开）：\n  - Mermaid 架构图表：`mflow`（流程图）、`mseq`（时序图）、`mstate`（状态机）、`mer`（ER 实体关系图）\n  - 文档排版组件：`anote` / `awarn`（GitHub Alert 提示框）、`tbl`（3 列对比表）、`details`（折叠块）、`fm`（YAML Frontmatter）、`todo`（阶段 Checklist）\n- **3 套标准文档模板**：一键生成 `RFC-0001-design.md`、`ADR-0001-decision.md` 与 `README.md`（均采用 `create_only` 安全模式，不覆盖已有文件）。\n- **片段速查表**：随时在插件详情页查看全部触发前缀。\n\n## 启用方法\n点击上方 **安装** 即可在任意 Markdown 缓冲区使用代码片段，或在详情页一键生成技术文档模板。"
     },
     {
       "id": "acode.midnight",
@@ -205,6 +284,28 @@
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#22262E\"/>\n      <stop offset=\"100%\" stop-color=\"#14171D\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#4C5566\" stroke-opacity=\"0.55\" stroke-width=\"1.5\"/>\n  <!-- Top-left: minimalist folder -->\n  <g fill=\"none\" stroke=\"#E2E8F0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M12.5 16.5C12.5 15.1 13.6 14 15 14H18.2C18.9 14 19.5 14.3 19.9 14.9L20.8 16.1C21.1 16.5 21.6 16.7 22.1 16.7H26.5C27.9 16.7 29 17.8 29 19.2V25.5C29 26.9 27.9 28 26.5 28H15C13.6 28 12.5 26.9 12.5 25.5V16.5Z\" fill=\"#E2E8F0\" fill-opacity=\"0.1\"/>\n    <path d=\"M12.5 19.8H29\" stroke-width=\"1.4\" stroke-opacity=\"0.45\"/>\n  </g>\n  <!-- Top-right: minimalist JSON braces -->\n  <g fill=\"none\" stroke=\"#CBD5E1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M40.5 14.2C38.9 14.2 38.2 15 38.2 16.5V18.8C38.2 20.1 37.5 20.8 36.2 21C37.5 21.2 38.2 21.9 38.2 23.2V25.5C38.2 27 38.9 27.8 40.5 27.8\"/>\n    <path d=\"M47.5 14.2C49.1 14.2 49.8 15 49.8 16.5V18.8C49.8 20.1 50.5 20.8 51.8 21C50.5 21.2 49.8 21.9 49.8 23.2V25.5C49.8 27 49.1 27.8 47.5 27.8\"/>\n    <circle cx=\"44\" cy=\"21\" r=\"1.35\" fill=\"#CBD5E1\" stroke=\"none\"/>\n  </g>\n  <!-- Bottom-left: minimalist code brackets -->\n  <g fill=\"none\" stroke=\"#CBD5E1\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M17.2 38.2L12.7 42.7L17.2 47.2\"/>\n    <path d=\"M24.3 38.2L28.8 42.7L24.3 47.2\"/>\n    <path d=\"M22.2 36.8L19.3 48.6\" stroke-opacity=\"0.7\"/>\n  </g>\n  <!-- Bottom-right: minimalist dog-ear document -->\n  <g fill=\"none\" stroke=\"#E2E8F0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M39.5 34.5H45.2L50 39.3V48.5C50 49.9 48.9 51 47.5 51H39.5C38.1 51 37 49.9 37 48.5V37C37 35.6 38.1 34.5 39.5 34.5Z\" fill=\"#E2E8F0\" fill-opacity=\"0.09\"/>\n    <path d=\"M45.2 34.5V38.2C45.2 38.9 45.8 39.5 46.5 39.5H50\" stroke-width=\"1.6\" stroke-opacity=\"0.72\"/>\n  </g>\n</svg>",
       "readme": "# Minimal Line Icons\n\n极简线性单色文件与目录图标主题，沿用 Mgso 与 macOS SF Symbols 的精细线框美学，与 `Tinted File Icons` 彩色图标互补，为追求克制、安静阅读体验的开发者提供零色彩干扰的工作台视觉层级。\n\n## 设计特点\n- **统一精细线框**：全套 39 类纯矢量轮廓均基于 24×24 网格手工绘制，采用圆润端点与轻微层次透明填充（`fill-opacity`），在任意 DPI 与缩放比例下均锐利清晰。\n- **零色彩噪音的层次感**：目录轮廓对比度略高于普通文件，不依赖高饱和色块即可快速分辨目录结构与文件类型。\n- **深浅色主题自适应**：独立调校深色主题（冷银灰 `#D2D9E4` / `#B6BFCB`）与浅色主题（石墨灰 `#373E49` / `#525B69`）双套矢量资源，自动随编辑器外观切换。\n\n## 覆盖范围（39 类图标 · 290+ 扩展名与文件名）\n- **核心结构**：目录（折叠 / 展开）、通用文件\n- **主流语言**：Rust、TypeScript、JavaScript、React (`tsx`/`jsx`)、Python、Go、Java、Vue、Angular、C/C++/Obj-C、Swift、Kotlin、Ruby、通用代码 (`cs`/`php`/`lua`/`zig`/`dart`/`svelte`/`astro` 等)\n- **Web 与样式**：HTML/XML/模板、CSS/SCSS/Less、SVG 矢量贝塞尔图标\n- **数据与文档**：JSON/JSONC、Markdown、README / AI 指令文档（`CLAUDE.md`、`AGENTS.md`、`GEMINI.md` 等）、SQL/Prisma/GraphQL/Protobuf、CSV 表格、Diff/Log、文本与 PDF\n- **工程与 DevOps**：配置滑块（TOML/YAML/INI/Cargo.toml/pyproject.toml 等）、依赖包与锁文件立方体、Docker 容器、Git 忽略与配置、Shell/Makefile 终端、`.env` 与证书锁、License 盾牌\n- **测试与资源**：单测烧瓶（`*.test.ts`、`*.spec.ts`、`*.test.js` 等复合后缀优先匹配）、图片、音视频、压缩包、字体\n\n## 启用方法\n点击上方 **安装** 后，点击 **应用文件图标** 即可在资源管理器、编辑器标签栏、Quick Open 与全局搜索结果中即时生效，无需重启；随时可切换回 **Tinted File Icons** 或恢复默认图标。"
+    },
+    {
+      "id": "acode.one-dark-pro",
+      "name": "One Dark Pro",
+      "summary": "经典高人气深色主题（One Dark Pro），以沉稳炭灰画布 #282C34 搭配标志性晴空蓝、兰花紫与鼠尾草绿语法高亮，百看不厌。",
+      "version": "1.0.0",
+      "sha256": "094310af513327c3152a600e2c20015b777c1915b4bee7aed950ad4bbb3b35a4",
+      "capabilities": [
+        "color_theme"
+      ],
+      "size_bytes": 4146,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "swatches": [
+        "#282c34",
+        "#21252b",
+        "#61afef",
+        "#abb2bf"
+      ],
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#2C313A\"/>\n      <stop offset=\"100%\" stop-color=\"#21252B\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#61AFEF\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <rect x=\"8\" y=\"11\" width=\"48\" height=\"42\" rx=\"7\" fill=\"#282C34\" stroke=\"#3E4451\" stroke-width=\"1.4\"/>\n  <path d=\"M8 18C8 14.1 11.1 11 15 11H49C52.9 11 56 14.1 56 18V21H8V18Z\" fill=\"#21252B\"/>\n  <circle cx=\"14\" cy=\"16\" r=\"2\" fill=\"#E06C75\"/>\n  <circle cx=\"20.5\" cy=\"16\" r=\"2\" fill=\"#E5C07B\"/>\n  <circle cx=\"27\" cy=\"16\" r=\"2\" fill=\"#98C379\"/>\n  <rect x=\"10\" y=\"23\" width=\"11\" height=\"28\" rx=\"3\" fill=\"#21252B\"/>\n  <rect x=\"25\" y=\"26\" width=\"18\" height=\"3.5\" rx=\"1.75\" fill=\"#C678DD\"/>\n  <rect x=\"25\" y=\"33\" width=\"23\" height=\"3.5\" rx=\"1.75\" fill=\"#61AFEF\"/>\n  <rect x=\"25\" y=\"40\" width=\"15\" height=\"3.5\" rx=\"1.75\" fill=\"#98C379\"/>\n  <circle cx=\"48\" cy=\"41.5\" r=\"3\" fill=\"#E06C75\"/>\n</svg>",
+      "readme": "# One Dark Pro\n\n经久不衰的 **One Dark Pro** 经典深色主题，完整还原标志性的中性炭灰层次与高辨识度语义高亮，长时间阅读代码舒适耐看。\n\n## 配色特点\n- **经典炭灰界面层次**：编辑器 `#282C34`、侧边栏与标题栏 `#21252B`、浮层 `#2C313A`，层级清晰克制。\n- **高辨识度语义语法**：兰花紫关键字 `#C678DD`、晴空蓝函数 `#61AFEF`、鼠尾草绿字符串 `#98C379`、柔金类型 `#E5C07B`、珊瑚红属性与标签 `#E06C75`。\n- **绝配极简图标**：搭配 `Minimal Line Icons` 可呈现极干净的极客工作台质感。\n\n## 启用方法\n点击上方 **安装** 后，点击 **应用主题** 即可即时生效，也可在 **设置 → 外观** 中随时切换。"
     },
     {
       "id": "acode.project-templates",
@@ -315,6 +416,25 @@
       "min_acode_version": "1.0.0",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#341D13\"/>\n      <stop offset=\"100%\" stop-color=\"#19100C\"/>\n    </linearGradient>\n    <linearGradient id=\"gear\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FF8C42\"/>\n      <stop offset=\"100%\" stop-color=\"#E85319\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\" stroke=\"#F47B3E\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"url(#gear)\" stroke-width=\"4\" stroke-dasharray=\"5.5 4.2\"/>\n  <circle cx=\"32\" cy=\"32\" r=\"15.5\" fill=\"#23140E\" stroke=\"#FFB074\" stroke-opacity=\"0.5\" stroke-width=\"1.5\"/>\n  <path d=\"M25.5 26L19.5 32L25.5 38\" fill=\"none\" stroke=\"#FFE0C2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M38.5 26L44.5 32L38.5 38\" fill=\"none\" stroke=\"#FFE0C2\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M34.2 24.5L29.8 39.5\" fill=\"none\" stroke=\"#FF8C42\" stroke-width=\"2.8\" stroke-linecap=\"round\"/>\n</svg>",
       "readme": "# Rust 常用片段\n\n内置 8 个常用 Rust 代码模板，支持 `$1`/`$0` 多光标占位符与多行自动缩进对齐，插入后一次撤销即可完整回退。\n\n## 包含片段一览\n- `testfn` — 单元测试函数（`#[test] fn ...()`）\n- `testmod` — `#[cfg(test)] mod tests` 测试模块骨架\n- `structd` — 带常用 `#[derive(Debug, Clone)]` 的结构体定义\n- `implb` — `impl` 方法实现块\n- `enumd` — 带派生的枚举类型模板\n- `resultfn` — 返回 `anyhow::Result<T>` 的错误处理函数\n- `matchopt` — `Option` 匹配分支模板\n- `matchres` — `Result` 匹配分支模板\n\n## 使用方法\n1. 安装后即自动生效（无需额外开启）。\n2. 在任意 `.rs` 文件中按 `Cmd+Shift+P` / `Ctrl+Shift+P`（或 `F1`），运行 **插入代码片段**。\n3. 输入短名（如 `testfn`、`resultfn`）回车插入，自动选中首个占位符以便直接改名。"
+    },
+    {
+      "id": "acode.security-review-pack",
+      "name": "安全审计 & Code Review AI 套件",
+      "summary": "跨语言 AI 安全护栏与审查规范套件：自动向所有智能体注入 OWASP Top 10、密钥防泄漏与分级 Code Review 准则，附安全自查清单与状态栏守护徽章。",
+      "version": "1.0.0",
+      "sha256": "172f7fb110b9c4e364eaf057b9ade794ea9868be0f5651e39c3ccc85f1a5596e",
+      "capabilities": [
+        "agent_rules",
+        "configuration",
+        "views",
+        "status_bar"
+      ],
+      "size_bytes": 8533,
+      "author": "acode",
+      "license": "MIT",
+      "min_acode_version": "1.0.0",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\">\n  <defs>\n    <linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#0F766E\"/>\n      <stop offset=\"100%\" stop-color=\"#134E4A\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"14\" fill=\"url(#bg)\"/>\n  <path d=\"M32 11L49 18V31.5C49 42.5 41.8 50.5 32 54C22.2 50.5 15 42.5 15 31.5V18L32 11Z\" fill=\"#CCFBF1\" fill-opacity=\"0.14\" stroke=\"#99F6E4\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/>\n  <path d=\"M24.5 32.5L29.8 37.8L40 27\" fill=\"none\" stroke=\"#F0FDFA\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+      "readme": "# 安全审计 & Code Review AI 套件\n\n跨语言 AI 安全护栏与代码审查增强插件：启用后立即为 acode 内置的全部 AI 智能体（Claude、Codex、Gemini、Qwen、GitHub Copilot）注入统一的安全开发与分级审查规范。\n\n## 核心能力\n- **3 条全局安全与审查智能体规则**：\n  - **OWASP 注入与路径防线**：参数化查询、子进程参数数组、路径规范化防穿越、SSRF/XSS 校验。\n  - **密钥防泄漏与权限边界**：杜绝硬编码密钥与敏感日志、强制资源级越权核查与超时边界。\n  - **分级 Code Review 准则**：按 `[Critical]` / `[High]` / `[Medium]` / `[Nit]` 输出定位、风险路径与最小安全修复。\n- **Top 10 安全自查清单 & 审查评级视图**：随时从底部状态栏 `Sec Audit` 徽章一键直达。\n- **按需开关**：日常写代码或做发版前安全审查时可随时启用/禁用，无需修改项目仓库文件。\n\n## 启用方法\n点击上方 **安装** 即自动激活状态栏守护徽章与智能体规范；若仅需在评审阶段使用，可在扩展列表随时切换禁用/启用。"
     },
     {
       "id": "acode.tokyo-night",

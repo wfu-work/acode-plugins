@@ -1,0 +1,25 @@
+[
+  {
+    "key": "commit_style",
+    "title": "提交信息风格",
+    "description": "团队采用的 Git Commit 标题前缀规范。",
+    "kind": "enum",
+    "default": "conventional",
+    "options": ["conventional", "angular", "simple"]
+  },
+  {
+    "key": "commit_language",
+    "title": "提交描述语言",
+    "description": "偏好使用英文或中文撰写提交主题与 PR 描述。",
+    "kind": "enum",
+    "default": "zh-CN",
+    "options": ["zh-CN", "en"]
+  },
+  {
+    "key": "require_diff_review",
+    "title": "提交前检查 diff --stat",
+    "description": "提醒在提交前核对改动文件列表与测试结果。",
+    "kind": "boolean",
+    "default": true
+  }
+]

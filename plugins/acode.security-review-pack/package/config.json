@@ -1,0 +1,24 @@
+[
+  {
+    "key": "audit_level",
+    "title": "安全审查严格级别",
+    "description": "设定团队审查门槛：常规开发、严格防护或发版前安全门禁。",
+    "kind": "enum",
+    "default": "strict",
+    "options": ["standard", "strict", "release-gate"]
+  },
+  {
+    "key": "block_hardcoded_secrets",
+    "title": "强制阻断硬编码密钥",
+    "description": "要求在提交与审查阶段严查 Token、私钥与内网连接串。",
+    "kind": "boolean",
+    "default": true
+  },
+  {
+    "key": "require_severity_tags",
+    "title": "Review 结论按严重级别分级",
+    "description": "要求审查意见标注 [Critical] / [High] / [Medium] / [Nit]。",
+    "kind": "boolean",
+    "default": true
+  }
+]

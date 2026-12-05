@@ -1,0 +1,16 @@
+[
+  {
+    "id": "go-idiomatic-errors",
+    "name": "Go 地道错误处理与接口边界",
+    "description": "在 Go 工作区强制显式处理错误、使用 %w 包装上下文，避免无意义的 panic。",
+    "when_files": ["go.mod"],
+    "body": "In Go repositories, handle every returned error explicitly and wrap context with `fmt.Errorf(\"...: %w\", err)` so `errors.Is`/`errors.As` remain intact. Never use `panic` for expected runtime failures. Keep interfaces small and define them on the consumer side."
+  },
+  {
+    "id": "go-concurrency-and-test-gate",
+    "name": "Go 并发安全与竞态测试门禁",
+    "description": "要求传递 context.Context、显式控制 goroutine 生命周期，并用 -race 验收。",
+    "when_files": ["go.mod"],
+    "body": "Pass `context.Context` as the first parameter for I/O or cancellable work, always `defer cancel()` for derived contexts, and ensure every goroutine has a clear exit path. After modifying Go code, verify with `go vet ./...` and `go test -race ./...`."
+  }
+]

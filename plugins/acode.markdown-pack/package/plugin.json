@@ -1,0 +1,16 @@
+{
+  "api_version": 2,
+  "id": "acode.markdown-pack",
+  "name": "Markdown & 架构文档套件",
+  "version": "1.0.0",
+  "summary": "面向技术文档与架构设计的写作套件：内置 10 个 Mermaid 图表/Alert/表格片段、RFC/ADR/README 文件模板与语法速查表。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Snippets", "Templates"],
+  "snippets": "snippets.json",
+  "file_templates": "file_templates.json",
+  "views": "views.json"
+}

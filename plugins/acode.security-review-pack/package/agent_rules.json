@@ -1,0 +1,23 @@
+[
+  {
+    "id": "owasp-injection-and-path-guard",
+    "name": "OWASP 注入与路径安全防线",
+    "description": "防止 SQL 注入、命令注入、路径遍历、SSRF 与 XSS 等高频高危漏洞。",
+    "when_files": [],
+    "body": "Enforce defensive security on all untrusted input: always use parameterized queries (never concatenate SQL), pass argv arrays to subprocesses instead of shell string interpolation, canonicalize and boundary-check user-supplied file paths against symlinks/traversal (`..`), validate outbound URLs against SSRF, and escape untrusted HTML/SVG output."
+  },
+  {
+    "id": "secrets-and-authz-boundary",
+    "name": "密钥防泄漏与权限边界核查",
+    "description": "杜绝硬编码凭证、日志泄露敏感信息与越权访问漏洞。",
+    "when_files": [],
+    "body": "Never hardcode API keys, passwords, private keys, or session tokens in source code, tests, or committed configs. Redact secrets and PII from logs and error responses. Verify both authentication and explicit resource-level authorization (ownership/RBAC) on every mutating or sensitive handler, and set bounded network/parse timeouts."
+  },
+  {
+    "id": "structured-code-review-rubric",
+    "name": "分级 Code Review 与边界回归清单",
+    "description": "在代码审查时按严重级别输出具体定位、触发场景与修复建议。",
+    "when_files": [],
+    "body": "When performing code reviews or auditing diffs, prioritize correctness, security, concurrency races/TOCTOU, resource leaks, and error handling over cosmetic style. Tag each finding with `[Critical]`, `[High]`, `[Medium]`, or `[Nit]`, cite exact file paths and lines, explain the concrete failure or exploit path, and propose a minimal safe fix."
+  }
+]

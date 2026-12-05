@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "acode.one-dark-pro",
+  "name": "One Dark Pro",
+  "version": "1.0.0",
+  "summary": "经典高人气深色主题（One Dark Pro），以沉稳炭灰画布 #282C34 搭配标志性晴空蓝、兰花紫与鼠尾草绿语法高亮，百看不厌。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Themes"],
+  "color_theme": "colors.json"
+}

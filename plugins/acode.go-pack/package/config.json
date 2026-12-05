@@ -1,0 +1,25 @@
+[
+  {
+    "key": "go_toolchain",
+    "title": "目标 Go 版本",
+    "description": "指定当前项目面向的 Go 工具链基准版本。",
+    "kind": "enum",
+    "default": "1.24",
+    "options": ["1.22", "1.23", "1.24", "1.25"]
+  },
+  {
+    "key": "race_detector",
+    "title": "默认开启 -race 竞态检测",
+    "description": "指示团队与 AI 规范在单测阶段优先附加 -race 标志。",
+    "kind": "boolean",
+    "default": true
+  },
+  {
+    "key": "linter",
+    "title": "静态分析工具",
+    "description": "项目偏好的 Go 静态检查与 Lint 工具链。",
+    "kind": "enum",
+    "default": "golangci-lint",
+    "options": ["go vet", "golangci-lint", "staticcheck"]
+  }
+]

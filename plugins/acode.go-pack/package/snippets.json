@@ -1,0 +1,72 @@
+[
+  {
+    "language": "go",
+    "prefix": "errw",
+    "name": "错误判断与上下文包装",
+    "description": "使用 fmt.Errorf(\"%w\") 显式向上包装错误上下文。",
+    "body": "if err != nil {\n\treturn fmt.Errorf(\"${1:operation failed}: %w\", err)\n}\n$0"
+  },
+  {
+    "language": "go",
+    "prefix": "tdt",
+    "name": "表驱动单元测试 (Table-Driven Test)",
+    "description": "创建符合 Go 惯用法的 t.Run 表驱动测试骨架。",
+    "body": "func Test${1:Feature}(t *testing.T) {\n\ttests := []struct {\n\t\tname string\n\t\tin   ${2:string}\n\t\twant ${3:string}\n\t}{\n\t\t{name: \"basic\", in: \"\", want: \"\"},\n\t}\n\tfor _, tc := range tests {\n\t\tt.Run(tc.name, func(t *testing.T) {\n\t\t\tgot := ${4:fn}(tc.in)\n\t\t\tif got != tc.want {\n\t\t\t\tt.Fatalf(\"got %v, want %v\", got, tc.want)\n\t\t\t}\n\t\t})\n\t}\n}\n$0"
+  },
+  {
+    "language": "go",
+    "prefix": "httph",
+    "name": "HTTP JSON Handler",
+    "description": "定义标准库 net/http JSON 响应处理器。",
+    "body": "func handle${1:Health}(w http.ResponseWriter, r *http.Request) {\n\tw.Header().Set(\"Content-Type\", \"application/json\")\n\tw.WriteHeader(http.StatusOK)\n\t_ = json.NewEncoder(w).Encode(map[string]any{\n\t\t\"status\": \"ok\",\n\t})\n}\n$0"
+  },
+  {
+    "language": "go",
+    "prefix": "mw",
+    "name": "HTTP 中间件骨架",
+    "description": "封装带请求耗时日志的 net/http 中间件。",
+    "body": "func ${1:loggingMiddleware}(next http.Handler) http.Handler {\n\treturn http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {\n\t\tstart := time.Now()\n\t\tnext.ServeHTTP(w, r)\n\t\tslog.Info(\"http request\", \"method\", r.Method, \"path\", r.URL.Path, \"dur\", time.Since(start))\n\t})\n}\n$0"
+  },
+  {
+    "language": "go",
+    "prefix": "ctxto",
+    "name": "带超时的 Context",
+    "description": "创建 context.WithTimeout 并立即 defer cancel() 防止泄漏。",
+    "body": "ctx, cancel := context.WithTimeout(${1:ctx}, ${2:5*time.Second})\ndefer cancel()\n$0"
+  },
+  {
+    "language": "go",
+    "prefix": "egrp",
+    "name": "errgroup 并发任务组",
+    "description": "使用 golang.org/x/sync/errgroup 有界并发执行并传播首个错误。",
+    "body": "g, gctx := errgroup.WithContext(${1:ctx})\ng.SetLimit(${2:8})\nfor _, item := range ${3:items} {\n\tg.Go(func() error {\n\t\treturn ${4:process}(gctx, item)\n\t})\n}\nif err := g.Wait(); err != nil {\n\treturn fmt.Errorf(\"batch failed: %w\", err)\n}\n$0"
+  },
+  {
+    "language": "go",
+    "prefix": "sjson",
+    "name": "JSON 结构体定义",
+    "description": "声明带 json tag 与 omitempty 的 Go 结构体。",
+    "body": "type ${1:Payload} struct {\n\tID   string `json:\"id\"`\n\tName string `json:\"name,omitempty\"`\n\t$0\n}\n"
+  },
+  {
+    "language": "go",
+    "prefix": "iface",
+    "name": "小粒度接口定义",
+    "description": "遵循消费侧定义小接口的 Go 设计惯例。",
+    "body": "type ${1:Store} interface {\n\tGet(ctx context.Context, id string) (${2:*Item}, error)\n\t$0\n}\n"
+  },
+  {
+    "language": "go",
+    "prefix": "bench",
+    "name": "Go 基准测试 (Benchmark)",
+    "description": "创建带 b.ReportAllocs() 内存分配统计的性能基准测试。",
+    "body": "func Benchmark${1:Target}(b *testing.B) {\n\tb.ReportAllocs()\n\tfor b.Loop() {\n\t\t$0\n\t}\n}\n"
+  },
+  {
+    "language": "go",
+    "prefix": "graceful",
+    "name": "信号感知优雅关闭骨架",
+    "description": "使用 signal.NotifyContext 监听 SIGINT/SIGTERM 并优雅停止服务。",
+    "body": "ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)\ndefer stop()\n\n<-ctx.Done()\nshutdownCtx, cancel := context.WithTimeout(context.Background(), ${1:10*time.Second})\ndefer cancel()\n$0"
+  }
+]

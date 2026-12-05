@@ -20,6 +20,9 @@
 | `acode.devops-pack` | `1.0.0` | `snippets`, `file_templates`, `configuration`, `views` | Docker & CI/CD 工程套件：多阶段 Dockerfile、Compose 与 GitHub Actions 模板及片段。 |
 | `acode.rust-agent-guide` | `1.0.1` | `agent_rules`, `configuration`, `views`, `status_bar` | Rust Agent 工程规范：在 `Cargo.toml` 工作区自动注入 AI 规范 + 状态栏徽章。 |
 | `acode.go` | `1.1.1` | `language_server`, `views`, `status_bar` | Go 语言支持：本机 `gopls` 跳转、悬停、引用、实现、格式化与整理导入 + 命令速查。 |
+| `acode.rust` | `1.0.0` | `language_server`, `views`, `status_bar` | Rust 语言支持：本机 `rust-analyzer` 定义跳转与悬停类型文档提示 + 速查表。 |
+| `acode.typescript` | `1.0.0` | `language_server`, `views`, `status_bar` | TypeScript / JS 语言支持：本机 `typescript-language-server` 跳转与悬停提示 + 速查表。 |
+| `acode.python` | `1.0.0` | `language_server`, `views`, `status_bar` | Python 语言支持：本机 `Pyright` / `Basedpyright` 跳转与悬停类型提示 + 速查表。 |
 | `acode.angular` | `1.1.1` | `language_server`, `views`, `status_bar` | Angular 语言支持：本机 Angular 语言服务外部 HTML 模板跳转 + 配置速查。 |
 | `acode.vue` | `1.1.1` | `language_server`, `views`, `status_bar` | Vue 3 语言支持：本机 Vue 语言工具 `.vue` 跳转 + 配置速查。 |
 | `acode.java` | `1.1.1` | `language_server`, `views`, `status_bar` | Java 语言支持：本机 JDK 21+ 轻量跳转与可选 JDT LS Maven 增强模式 + 速查表。 |

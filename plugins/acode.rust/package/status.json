@@ -1,0 +1,6 @@
+{
+  "label": "Rust LSP",
+  "tooltip": "Rust 语言支持（rust-analyzer）：点击查看配置与快捷键速查。",
+  "icon": "cpu",
+  "tone": "accent"
+}

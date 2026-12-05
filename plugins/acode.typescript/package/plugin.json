@@ -1,0 +1,15 @@
+{
+  "api_version": 2,
+  "id": "acode.typescript",
+  "name": "TypeScript / JS 语言支持",
+  "version": "1.0.0",
+  "summary": "使用本机 typescript-language-server，为 TS、TSX、JS 与 JSX 项目提供定义跳转、类型声明定位与悬停提示。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "views": "views.json",
+  "status_bar": "status.json",
+  "language_server": "typescript"
+}

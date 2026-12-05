@@ -1,0 +1,6 @@
+{
+  "label": "Python LSP",
+  "tooltip": "Python 语言支持（Pyright / Basedpyright）：点击查看安装与速查表。",
+  "icon": "terminal",
+  "tone": "accent"
+}

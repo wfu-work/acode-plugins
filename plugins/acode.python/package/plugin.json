@@ -1,0 +1,15 @@
+{
+  "api_version": 2,
+  "id": "acode.python",
+  "name": "Python 语言支持",
+  "version": "1.0.0",
+  "summary": "使用本机 Pyright 或 Basedpyright，为 Python 项目提供定义跳转、.pyi 类型存根定位与悬停类型提示。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "views": "views.json",
+  "status_bar": "status.json",
+  "language_server": "python"
+}

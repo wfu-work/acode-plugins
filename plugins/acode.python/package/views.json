@@ -1,0 +1,14 @@
+[
+  {
+    "id": "python-lsp-guide",
+    "title": "Python 语言服务速查",
+    "description": "自动识别 pyproject.toml、pyrightconfig.json、setup.py 与 requirements.txt 根目录。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "支持后缀", "value": ".py / .pyi（含类型存根文件跳转）" },
+      { "key": "F12 / Cmd+点击", "value": "跳转到类、函数、导入模块与类型定义" },
+      { "key": "鼠标悬停", "value": "查看静态类型推断与 Docstring" },
+      { "key": "安装方式", "value": "npm --prefix <工具目录> install pyright 或 uv tool install basedpyright" }
+    ]
+  }
+]

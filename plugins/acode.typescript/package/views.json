@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ts-lsp-guide",
+    "title": "TypeScript / JS 语言服务速查",
+    "description": "自动识别最近的 tsconfig.json / jsconfig.json 或 package.json 项目根目录。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "支持后缀", "value": ".ts / .tsx / .mts / .cts / .js / .jsx / .mjs / .cjs" },
+      { "key": "F12 / Cmd+点击", "value": "跳转到模块导出、组件、接口与 .d.ts 类型定义" },
+      { "key": "鼠标悬停", "value": "查看类型签名与 JSDoc 注释" },
+      { "key": "隔离安装", "value": "npm --prefix <工具目录> install typescript-language-server typescript" }
+    ]
+  }
+]

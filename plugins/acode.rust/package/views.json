@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rust-lsp-guide",
+    "title": "Rust 语言服务速查",
+    "description": "启用后自动查找 PATH 与 ~/.cargo/bin 中的 rust-analyzer。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "F12 / Cmd+点击", "value": "跳转到函数、类型、Trait 与模块定义" },
+      { "key": "鼠标悬停", "value": "查看推断类型、方法签名与文档注释" },
+      { "key": "安装 rust-analyzer", "value": "rustup component add rust-analyzer" },
+      { "key": "Workspace 识别", "value": "自动向上定位最外层 [workspace] Cargo.toml" }
+    ]
+  }
+]

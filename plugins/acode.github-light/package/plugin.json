@@ -1,0 +1,13 @@
+{
+  "api_version": 2,
+  "id": "acode.github-light",
+  "name": "GitHub Light",
+  "version": "1.0.0",
+  "summary": "清爽通透的浅色主题，纯白编辑区搭配冷灰侧栏与高可读性 GitHub 语法着色，日间编码清晰锐利。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "color_theme": "colors.json"
+}

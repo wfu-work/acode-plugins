@@ -1,0 +1,18 @@
+[
+  {
+    "key": "target_version",
+    "title": "目标 Python 版本",
+    "description": "指示当前项目面向的最低 Python 运行时版本。",
+    "kind": "enum",
+    "default": "3.12",
+    "options": ["3.11", "3.12", "3.13"]
+  },
+  {
+    "key": "env_tool",
+    "title": "依赖与虚拟环境工具",
+    "description": "团队偏好的依赖管理与运行工具。",
+    "kind": "enum",
+    "default": "uv",
+    "options": ["uv", "poetry", "pip-venv", "conda"]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "key": "strict_no_any",
+    "title": "禁止生产代码出现 any",
+    "description": "提醒优先使用 unknown、泛型或判别联合类型。",
+    "kind": "boolean",
+    "default": true
+  },
+  {
+    "key": "package_manager",
+    "title": "偏好包管理器",
+    "description": "团队常用的 Node 包管理工具。",
+    "kind": "enum",
+    "default": "pnpm",
+    "options": ["pnpm", "npm", "yarn", "bun"]
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "python-typing-and-errors",
+    "name": "Python 类型注解与异常边界",
+    "description": "在 Python 工作区使用现代类型语法并禁止裸 except 吞没异常。",
+    "when_files": ["pyproject.toml", "requirements.txt"],
+    "body": "In Python code, use modern Python 3.11+ typing syntax (`list[str]`, `dict[str, Any]`, `X | None`), annotate public function parameters and return values, use `pathlib.Path` with explicit `encoding=\"utf-8\"`, and never use bare `except:` clauses."
+  },
+  {
+    "id": "python-ruff-pytest-gate",
+    "name": "Ruff 与 Pytest 验收规范",
+    "description": "修改 Python 代码后运行静态检查与单元测试，并在虚拟环境中隔离依赖。",
+    "when_files": ["pyproject.toml", "requirements.txt"],
+    "body": "After modifying Python code, run the project's virtual environment checks (`ruff check`, `mypy`/`pyright` when configured, and `pytest`) and avoid installing packages globally into the system Python."
+  }
+]

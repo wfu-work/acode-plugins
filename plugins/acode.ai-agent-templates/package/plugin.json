@@ -1,0 +1,15 @@
+{
+  "api_version": 2,
+  "id": "acode.ai-agent-templates",
+  "name": "AI 智能体指令模板",
+  "version": "1.0.0",
+  "summary": "一键生成适配 Claude、Codex、Gemini、Qwen 与 GitHub Copilot 的项目级指令文件（CLAUDE.md、AGENTS.md、GEMINI.md、QWEN.md、copilot-instructions.md），不覆盖已有文件。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "file_templates": "file_templates.json",
+  "configuration": "config.json",
+  "views": "views.json"
+}

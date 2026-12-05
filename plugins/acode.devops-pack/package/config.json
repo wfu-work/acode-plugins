@@ -1,0 +1,17 @@
+[
+  {
+    "key": "base_image",
+    "title": "默认基础镜像风格",
+    "description": "团队偏好的容器运行基础镜像类型。",
+    "kind": "enum",
+    "default": "alpine",
+    "options": ["alpine", "debian-slim", "distroless"]
+  },
+  {
+    "key": "non_root",
+    "title": "强制非 root 容器用户",
+    "description": "生产镜像默认切换至低权限运行用户。",
+    "kind": "boolean",
+    "default": true
+  }
+]

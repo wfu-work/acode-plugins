@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ts-react-cheatsheet",
+    "title": "TS / React 片段与类型速查",
+    "description": "常用片段前缀与高频 TypeScript 工具类型。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "rfc / ust / uef / hook", "value": "TSX 组件、状态、副作用与自定义 Hook 片段" },
+      { "key": "fetchjson / union / zschema", "value": "请求封装、判别联合状态机与 Zod 校验片段" },
+      { "key": "Partial<T> / Pick<T, K> / Omit<T, K>", "value": "对象属性裁剪与可选转换" },
+      { "key": "ReturnType<F> / Awaited<T>", "value": "自动推导函数返回与 Promise 解包类型" },
+      { "key": "tsc --noEmit", "value": "提交前执行无产物静态类型检查" }
+    ]
+  }
+]

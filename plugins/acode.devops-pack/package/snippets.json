@@ -1,0 +1,58 @@
+[
+  {
+    "language": "dockerfile",
+    "prefix": "dfnode",
+    "name": "Node.js 多阶段 Dockerfile",
+    "description": "使用 node:22-alpine 多阶段构建并以非 root 用户运行。",
+    "body": "FROM node:22-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM node:22-alpine\nWORKDIR /app\nENV NODE_ENV=production\nUSER node\nCOPY --from=builder /app/dist ./dist\nCOPY --from=builder /app/package*.json ./\nRUN npm ci --omit=dev\nEXPOSE ${1:3000}\nCMD [\"node\", \"dist/index.js\"]\n$0"
+  },
+  {
+    "language": "dockerfile",
+    "prefix": "dfgo",
+    "name": "Go 静态二进制 Dockerfile",
+    "description": "编译静态 Go 二进制并复制到轻量 distroless/alpine 镜像。",
+    "body": "FROM golang:1.23-alpine AS builder\nWORKDIR /src\nCOPY go.mod go.sum ./\nRUN go mod download\nCOPY . .\nRUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags=\"-s -w\" -o /out/${1:app} ./cmd/${1:app}\n\nFROM alpine:3.21\nRUN adduser -D -H app\nUSER app\nCOPY --from=builder /out/${1:app} /usr/local/bin/${1:app}\nENTRYPOINT [\"/usr/local/bin/${1:app}\"]\n$0"
+  },
+  {
+    "language": "dockerfile",
+    "prefix": "dfpy",
+    "name": "Python slim Dockerfile",
+    "description": "基于 python:3.12-slim 的精简无缓存镜像构建模板。",
+    "body": "FROM python:3.12-slim\nWORKDIR /app\nENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1\nCOPY requirements.txt ./\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY . .\nEXPOSE ${1:8000}\nCMD [\"python\", \"-m\", \"uvicorn\", \"${2:app.main:app}\", \"--host\", \"0.0.0.0\", \"--port\", \"${1:8000}\"]\n$0"
+  },
+  {
+    "language": "dockerfile",
+    "prefix": "dfhealth",
+    "name": "Docker HEALTHCHECK 探针",
+    "description": "添加容器健康检查指令。",
+    "body": "HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \\\n  CMD wget -qO- http://127.0.0.1:${1:8080}/healthz || exit 1\n$0"
+  },
+  {
+    "language": "yaml",
+    "prefix": "ghci",
+    "name": "GitHub Actions CI 工作流",
+    "description": "包含 push/PR 触发、并发取消与测试步骤的 CI 模板。",
+    "body": "name: ${1:CI}\n\non:\n  push:\n    branches: [main]\n  pull_request:\n\nconcurrency:\n  group: \\${{ github.workflow }}-\\${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  verify:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - name: Run checks\n        run: ${2:npm test}\n$0"
+  },
+  {
+    "language": "yaml",
+    "prefix": "ghrust",
+    "name": "GitHub Actions Rust 检查任务",
+    "description": "带 rustfmt、clippy 与 cargo test 的 Rust CI job。",
+    "body": "  rust:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: dtolnay/rust-toolchain@stable\n        with:\n          components: rustfmt, clippy\n      - run: cargo fmt --all -- --check\n      - run: cargo clippy --locked --all-targets -- -D warnings\n      - run: cargo test --locked\n$0"
+  },
+  {
+    "language": "yaml",
+    "prefix": "ghmatrix",
+    "name": "GitHub Actions 多平台矩阵",
+    "description": "在 macOS / Linux / Windows 上并行验证的矩阵策略。",
+    "body": "    strategy:\n      fail-fast: false\n      matrix:\n        os: [ubuntu-latest, macos-latest, windows-latest]\n    runs-on: \\${{ matrix.os }}\n$0"
+  },
+  {
+    "language": "yaml",
+    "prefix": "dcsvc",
+    "name": "Docker Compose 服务条目",
+    "description": "添加带端口映射、环境变量与健康检查的 Compose 服务。",
+    "body": "  ${1:api}:\n    build: .\n    ports:\n      - \"${2:8080}:${2:8080}\"\n    env_file:\n      - .env\n    restart: unless-stopped\n$0"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "Python Guard",
+  "tooltip": "Python 工程与 Agent 套件已启用：含 Python 3.11+ 片段与 AI 规范。",
+  "icon": "sparkles",
+  "tone": "accent"
+}

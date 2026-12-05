@@ -1,0 +1,42 @@
+[
+  {
+    "id": "claude-md",
+    "name": "CLAUDE.md (Claude Agent)",
+    "description": "生成 Claude Agent 项目指令文件，明确构建命令、编码边界与验收流程。",
+    "default_filename": "CLAUDE.md",
+    "mode": "create_only",
+    "body": "# CLAUDE.md\n\n## 项目概览\n- 技术栈与核心目录请在此补充。\n\n## 开发与验收命令\n- 构建：`<build command>`\n- 检查：`<lint command>`\n- 测试：`<test command>`\n\n## 协作规范\n- 改动前先阅读相关模块与已有测试，避免未经确认的大范围重构。\n- 保持最小、聚焦、可验证的改动，不引入无依据的依赖或抑制告警属性。\n- 每次修改完成后运行格式化、静态检查与相关单元测试并汇报真实结果。\n"
+  },
+  {
+    "id": "agents-md",
+    "name": "AGENTS.md (Codex / 通用)",
+    "description": "生成跨智能体通用的 AGENTS.md 规范文件（Codex、GitHub Copilot 均默认读取）。",
+    "default_filename": "AGENTS.md",
+    "mode": "create_only",
+    "body": "# AGENTS.md\n\n## 仓库约定\n- 核心入口与模块边界：`<describe key directories>`\n- 代码风格：遵循仓库现有命名、格式化与错误处理约定。\n\n## 必跑验证\n1. 静态检查 / 类型检查\n2. 单元测试与关键回归用例\n\n## 禁止事项\n- 不要提交密钥、本机绝对路径或临时构建产物。\n- 不要在未获明确要求时修改与任务无关的既有代码。\n"
+  },
+  {
+    "id": "gemini-md",
+    "name": "GEMINI.md (Gemini CLI)",
+    "description": "生成 Gemini CLI 项目指令文件，约定中文回复、代码核查与验证步骤。",
+    "default_filename": "GEMINI.md",
+    "mode": "create_only",
+    "body": "# GEMINI.md\n\n## 工作方式\n- 默认使用简洁清晰的中文汇报进展与结果。\n- 修改代码前先确认相关类型定义、调用链与测试覆盖。\n- 完成改动后运行项目对应的 lint 与单测，确保零告警通过。\n\n## 项目结构说明\n- 请补充主要模块路径与构建命令。\n"
+  },
+  {
+    "id": "qwen-md",
+    "name": "QWEN.md (Qwen Code)",
+    "description": "生成 Qwen Code 项目指令文件，约束改动范围、安全边界与交付标准。",
+    "default_filename": "QWEN.md",
+    "mode": "create_only",
+    "body": "# QWEN.md\n\n## 开发规范\n- 严格遵循现有目录结构与代码风格，不做无关格式化。\n- 边界条件与异常路径需显式处理，不吞没错误。\n- 涉及配置、接口或公共逻辑变更时同步补齐单元测试。\n\n## 常用命令\n- 构建 / 检查 / 测试命令请按项目实际情况填写。\n"
+  },
+  {
+    "id": "copilot-instructions",
+    "name": "copilot-instructions.md (GitHub Copilot)",
+    "description": "生成 GitHub Copilot 指令模板（生成后可移动至 .github/copilot-instructions.md）。",
+    "default_filename": "copilot-instructions.md",
+    "mode": "create_only",
+    "body": "# GitHub Copilot Instructions\n\n> 提示：可将此文件移至 `.github/copilot-instructions.md` 供 GitHub Copilot 自动加载。\n\n## Coding Guidelines\n- Prefer small, readable functions with explicit error handling.\n- Follow the repository's existing architecture, naming, and test patterns.\n- Verify changes with lint and unit tests before concluding.\n"
+  }
+]

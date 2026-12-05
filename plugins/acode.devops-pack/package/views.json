@@ -1,0 +1,14 @@
+[
+  {
+    "id": "devops-cheatsheet",
+    "title": "Docker & CI/CD 速查表",
+    "description": "常用容器调试命令与内置片段前缀。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "docker build --progress=plain .", "value": "输出完整构建日志定位缓存失效步骤" },
+      { "key": "docker compose up -d --build", "value": "重建镜像并在后台启动编排服务" },
+      { "key": "dfnode / dfgo / dfpy / dfhealth", "value": "Dockerfile 多阶段镜像与健康探针片段" },
+      { "key": "ghci / ghrust / ghmatrix / dcsvc", "value": "GitHub Actions CI 与 Compose YAML 片段" }
+    ]
+  }
+]

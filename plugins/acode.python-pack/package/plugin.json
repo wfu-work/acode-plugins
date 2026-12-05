@@ -1,0 +1,17 @@
+{
+  "api_version": 2,
+  "id": "acode.python-pack",
+  "name": "Python 工程与 Agent 套件",
+  "version": "1.0.0",
+  "summary": "提供高频 Python 3.11+ 代码片段（dataclass、asyncio、pytest、FastAPI、Pydantic），并在 Python 工作区自动注入类型注解与测试验收规范。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "snippets": "snippets.json",
+  "agent_rules": "agent_rules.json",
+  "configuration": "config.json",
+  "views": "views.json",
+  "status_bar": "status.json"
+}

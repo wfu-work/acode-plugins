@@ -1,0 +1,15 @@
+[
+  {
+    "id": "soul-files-map",
+    "title": "5 大智能体指令文件路径速查",
+    "description": "对应 acode 内置支持的 Claude、Codex、Gemini、Qwen 与 GitHub Copilot 读取路径。",
+    "kind": "cheatsheet",
+    "items": [
+      { "key": "Claude Agent", "value": "项目根目录 CLAUDE.md / ~/.claude/CLAUDE.md" },
+      { "key": "Codex", "value": "项目根目录 AGENTS.md / ~/.codex/AGENTS.md" },
+      { "key": "Gemini CLI", "value": "项目根目录 GEMINI.md / ~/.gemini/GEMINI.md" },
+      { "key": "Qwen Code", "value": "项目根目录 QWEN.md / ~/.qwen/QWEN.md" },
+      { "key": "GitHub Copilot", "value": ".github/copilot-instructions.md 或 AGENTS.md" }
+    ]
+  }
+]

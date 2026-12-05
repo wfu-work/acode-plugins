@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ts-strict-types",
+    "name": "TypeScript 严格类型约束",
+    "description": "在前端 TypeScript 工作区避免滥用 any 并强制类型检查通过。",
+    "when_files": ["tsconfig.json", "package.json"],
+    "body": "In TypeScript code, avoid `any` and unsafe type assertions (`as any`). Prefer `unknown` with explicit type guards or schema validation, keep return types clear on exported APIs, and verify changes with `tsc --noEmit` (or the project's typecheck script)."
+  },
+  {
+    "id": "react-hooks-hygiene",
+    "name": "React 组件与 Hooks 规范",
+    "description": "确保 React 副作用可清理、状态不可变且依赖数组完整。",
+    "when_files": ["package.json"],
+    "body": "In React components, keep state updates immutable, declare complete Hook dependency arrays, clean up subscriptions/timers/requests inside `useEffect`, and avoid deriving state in effects when `useMemo` or direct computation suffices."
+  }
+]

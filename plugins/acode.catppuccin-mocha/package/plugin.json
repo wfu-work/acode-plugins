@@ -1,0 +1,13 @@
+{
+  "api_version": 2,
+  "id": "acode.catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "version": "1.0.0",
+  "summary": "经典柔和粉彩深色主题（Mocha），搭配丁香紫强调色与低疲劳暖灰底色，提供完整语法与状态配色。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "color_theme": "colors.json"
+}

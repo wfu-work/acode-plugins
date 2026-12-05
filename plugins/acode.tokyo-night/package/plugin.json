@@ -1,0 +1,13 @@
+{
+  "api_version": 2,
+  "id": "acode.tokyo-night",
+  "name": "Tokyo Night",
+  "version": "1.0.0",
+  "summary": "深邃蓝紫夜色界面与高辨识度霓虹语法高亮，兼顾长时间编码的柔和对比度与代码层次感。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "color_theme": "colors.json"
+}

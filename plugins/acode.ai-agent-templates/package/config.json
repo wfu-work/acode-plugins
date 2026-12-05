@@ -1,0 +1,17 @@
+[
+  {
+    "key": "primary_agent",
+    "title": "默认主力智能体",
+    "description": "记录当前团队优先维护的智能体指令文件。",
+    "kind": "enum",
+    "default": "claude-acp",
+    "options": ["claude-acp", "codex-acp", "gemini", "qwen-code", "github-copilot-cli"]
+  },
+  {
+    "key": "require_tests",
+    "title": "默认包含测试门禁条款",
+    "description": "推荐在项目指令中显式要求改动后运行 lint 与单测。",
+    "kind": "boolean",
+    "default": true
+  }
+]

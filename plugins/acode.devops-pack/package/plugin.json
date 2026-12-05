@@ -1,0 +1,16 @@
+{
+  "api_version": 2,
+  "id": "acode.devops-pack",
+  "name": "Docker & CI/CD 工程套件",
+  "version": "1.0.0",
+  "summary": "提供多阶段 Dockerfile、Docker Compose 与 GitHub Actions 工作流文件模板与高频片段，帮助项目快速搭建容器化与自动化持续集成。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "snippets": "snippets.json",
+  "file_templates": "file_templates.json",
+  "configuration": "config.json",
+  "views": "views.json"
+}

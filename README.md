@@ -11,6 +11,7 @@
 | `acode.catppuccin-mocha` | `1.0.0` | `color_theme` | Catppuccin Mocha：柔和粉彩深色主题与低疲劳暖灰底色。 |
 | `acode.github-light` | `1.0.0` | `color_theme` | GitHub Light：清爽纯白浅色主题与经典高可读语法配色。 |
 | `acode.file-icons` | `1.1.1` | `icon_theme` | Tinted File Icons：全工作台 SVG 彩色文件与目录图标（含深浅色变体）。 |
+| `acode.minimal-line-icons` | `1.0.0` | `icon_theme` | Minimal Line Icons：Mgso / SF Symbols 极简线性单色文件与目录图标（39 类轮廓，深浅色自适应）。 |
 | `acode.rust-snippets` | `1.1.1` | `snippets`, `views` | Rust 常用片段：8 个带 `$1`/`$0` 占位与自动缩进的代码模板 + 速查表。 |
 | `acode.ts-react-pack` | `1.0.0` | `snippets`, `agent_rules`, `configuration`, `views`, `status_bar` | TypeScript / React 开发套件：10 个 TS/TSX 片段 + AI 严格类型规范 + 速查表。 |
 | `acode.python-pack` | `1.0.0` | `snippets`, `agent_rules`, `configuration`, `views`, `status_bar` | Python 工程与 Agent 套件：9 个 Python 3.11+ 片段 + Ruff/Pytest 规范 + 速查表。 |

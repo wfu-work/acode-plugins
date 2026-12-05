@@ -1,0 +1,14 @@
+{
+  "api_version": 2,
+  "id": "acode.minimal-line-icons",
+  "name": "Minimal Line Icons",
+  "version": "1.0.0",
+  "summary": "极简线性单色文件与目录图标主题（Mgso / SF Symbols 精细线框风），覆盖 39 类文件轮廓与深浅色自适应变体，与彩色图标互补。",
+  "author": "acode",
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "readme": "README.md",
+  "min_acode_version": "1.0.0",
+  "categories": ["Icons"],
+  "icon_theme": "icons.json"
+}
